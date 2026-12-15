@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="@limaalef - Criado em 2026-12-13 20:50:39" generator-info-url="http://limaalef.com">
+<tv generator-info-name="@limaalef - Criado em 2026-12-13 23:59:34" generator-info-url="http://limaalef.com">
   <channel id="+SBT Kids">
     <display-name lang="pt">+SBT Kids</display-name>
   </channel>
@@ -170,9 +170,6 @@
   </channel>
   <channel id="ge-tv">
     <display-name lang="pt">ge-tv</display-name>
-  </channel>
-  <channel id="ge-tv-extra">
-    <display-name lang="pt">ge-tv-extra</display-name>
   </channel>
   <channel id="globonews">
     <display-name lang="pt">globonews</display-name>
@@ -7230,6 +7227,12 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <length units="minutes">3600</length>
     <episode-num system="xmltv_ns">83.347.</episode-num>
   </programme>
+  <programme start="20261213230000 -0300" stop="20261214000000 -0300" channel="BAND HD">
+    <title lang="pt">Canal Livre</title>
+    <desc lang="pt">Entrevistas com personalidades nacionais e internacionais, chefes de estado, lideranças da política e expoentes das áreas econômica, empresarial, cultural, esportiva e científica. Um momento para análise e reflexão.</desc>
+    <length units="minutes">3600</length>
+    <episode-num system="xmltv_ns">83.347.</episode-num>
+  </programme>
   <programme start="20261214000000 -0300" stop="20261214013000 -0300" channel="BAND HD">
     <title lang="pt">Estação Cinema: Black Water: Perigo no Oceano</title>
     <desc lang="pt">O agente especial Wheeler acorda prisioneiro em uma instalação secreta da CIA dentro de um submarino.</desc>
@@ -8067,6 +8070,16 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <episode-num system="xmltv_ns">23.347.</episode-num>
     <rating system="Brazil">
       <value>[12]</value>
+    </rating>
+  </programme>
+  <programme start="20261213233000 -0300" stop="20261214000000 -0300" channel="BAND NEWS">
+    <title lang="pt">BandNews DOCs</title>
+    <desc lang="pt">No BandNews DOCs você encontra um espaço dedicado a exibição de documentários com produções independentes que trazem narrativas históricas sobre temas relevantes e com legado especial</desc>
+    <length units="minutes">1800</length>
+    <category lang="en">news/current affairs (general)</category>
+    <episode-num system="xmltv_ns">23.347.</episode-num>
+    <rating system="Brazil">
+      <value>[L]</value>
     </rating>
   </programme>
   <programme start="20261213233000 -0300" stop="20261214000000 -0300" channel="BAND NEWS">
@@ -10440,6 +10453,15 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <title lang="pt">Prosperar com Deus</title>
     <desc lang="pt">Programa Prosperar com Deus - Igreja Universal do Reino de Deus.</desc>
     <length units="minutes">3540</length>
+    <rating system="Brazil">
+      <value>[L]</value>
+    </rating>
+  </programme>
+  <programme start="20261213230000 -0300" stop="20261214000000 -0300" channel="CBI">
+    <title lang="pt">Palavra Amiga</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <length units="minutes">3600</length>
+    <episode-num system="xmltv_ns">23.347.</episode-num>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
@@ -14211,6 +14233,12 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <length units="minutes">7200</length>
     <previously-shown/>
   </programme>
+  <programme start="20261213220000 -0300" stop="20261214000000 -0300" channel="ESPN">
+    <title lang="pt">Arsenal x Bournemouth</title>
+    <desc lang="pt">Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo.</desc>
+    <length units="minutes">7200</length>
+    <previously-shown/>
+  </programme>
   <programme start="20261214000000 -0300" stop="20261214003000 -0300" channel="ESPN">
     <title lang="pt">Visão ESPN: Os Bastidores de Montevidéu</title>
     <desc lang="pt">Apresentadores, narradores e comentaristas lembram momentos marcantes das transmissões de futebol internacional dos canais ESPN.</desc>
@@ -15820,6 +15848,12 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <length units="minutes">1800</length>
     <episode-num system="xmltv_ns">83.347.</episode-num>
   </programme>
+  <programme start="20261213233000 -0300" stop="20261214000000 -0300" channel="ESPN 4">
+    <title lang="pt">Inside Serie A</title>
+    <desc lang="pt">Um programa para conhecer a fundo a primeira divisão do futebol italiano e saber tudo sobre cada rodada: histórias, entrevistas, estatísticas, curiosidades e muito mais!</desc>
+    <length units="minutes">1800</length>
+    <episode-num system="xmltv_ns">83.347.</episode-num>
+  </programme>
   <programme start="20261214000000 -0300" stop="20261214020000 -0300" channel="ESPN 4">
     <title lang="pt">Coventry City x Aston Villa</title>
     <desc lang="pt">Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo.</desc>
@@ -16753,6 +16787,12 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <title lang="pt">Fenerbahce x Trabzonspor</title>
     <desc lang="pt">Torcidas apaixonadas e estádios vibrantes. O futebol turco é famoso pela garra, os grandes duelos e jogadores que dão tudo de si.</desc>
     <length units="minutes">7200</length>
+    <previously-shown/>
+  </programme>
+  <programme start="20261213213000 -0300" stop="20261214000000 -0300" channel="ESPN 6">
+    <title lang="pt">NFL: Houston Texans x Washington Commanders</title>
+    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
+    <length units="minutes">9000</length>
     <previously-shown/>
   </programme>
   <programme start="20261213213000 -0300" stop="20261214000000 -0300" channel="ESPN 6">
@@ -17937,6 +17977,12 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <length units="minutes">7200</length>
     <category lang="en">sports (general)</category>
   </programme>
+  <programme start="20261213220000 -0300" stop="20261214000000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <length units="minutes">7200</length>
+    <category lang="en">sports (general)</category>
+  </programme>
   <programme start="20261214000000 -0300" stop="20261214020000 -0300" channel="PREMIERE 2 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
@@ -18286,6 +18332,12 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261213200000 -0300" stop="20261213220000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <length units="minutes">7200</length>
+    <category lang="en">sports (general)</category>
+  </programme>
+  <programme start="20261213220000 -0300" stop="20261214000000 -0300" channel="PREMIERE 3 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <length units="minutes">7200</length>
@@ -18657,6 +18709,12 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <length units="minutes">3600</length>
     <category lang="en">sports (general)</category>
   </programme>
+  <programme start="20261213230000 -0300" stop="20261214000000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <length units="minutes">3600</length>
+    <category lang="en">sports (general)</category>
+  </programme>
   <programme start="20261214000000 -0300" stop="20261214020000 -0300" channel="PREMIERE 4 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
@@ -19006,6 +19064,12 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261213200000 -0300" stop="20261213220000 -0300" channel="PREMIERE 5 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <length units="minutes">7200</length>
+    <category lang="en">sports (general)</category>
+  </programme>
+  <programme start="20261213220000 -0300" stop="20261214000000 -0300" channel="PREMIERE 5 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <length units="minutes">7200</length>
@@ -19380,6 +19444,12 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <length units="minutes">3600</length>
     <category lang="en">sports (general)</category>
   </programme>
+  <programme start="20261213230000 -0300" stop="20261214000000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <length units="minutes">3600</length>
+    <category lang="en">sports (general)</category>
+  </programme>
   <programme start="20261214000000 -0300" stop="20261214020000 -0300" channel="PREMIERE 6 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
@@ -19729,6 +19799,12 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261213200000 -0300" stop="20261213220000 -0300" channel="PREMIERE 7 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <length units="minutes">7200</length>
+    <category lang="en">sports (general)</category>
+  </programme>
+  <programme start="20261213220000 -0300" stop="20261214000000 -0300" channel="PREMIERE 7 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <length units="minutes">7200</length>
@@ -21480,6 +21556,11 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <desc lang="pt">Libertadores e Sulamericana com jogos exclusivos.</desc>
     <length units="minutes">10800</length>
   </programme>
+  <programme start="20261213210000 -0300" stop="20261214000000 -0300" channel="Paramount+ 1">
+    <title lang="pt">Libertadores e Sulamericana</title>
+    <desc lang="pt">Libertadores e Sulamericana com jogos exclusivos.</desc>
+    <length units="minutes">10800</length>
+  </programme>
   <programme start="20261214000000 -0300" stop="20261214030000 -0300" channel="Paramount+ 1">
     <title lang="pt">Libertadores e Sulamericana</title>
     <desc lang="pt">Libertadores e Sulamericana com jogos exclusivos.</desc>
@@ -21681,6 +21762,11 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <length units="minutes">10800</length>
   </programme>
   <programme start="20261213180000 -0300" stop="20261213210000 -0300" channel="Paramount+ 2">
+    <title lang="pt">Libertadores e Sulamericana</title>
+    <desc lang="pt">Libertadores e Sulamericana com jogos exclusivos.</desc>
+    <length units="minutes">10800</length>
+  </programme>
+  <programme start="20261213210000 -0300" stop="20261214000000 -0300" channel="Paramount+ 2">
     <title lang="pt">Libertadores e Sulamericana</title>
     <desc lang="pt">Libertadores e Sulamericana com jogos exclusivos.</desc>
     <length units="minutes">10800</length>
@@ -21895,6 +21981,11 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <desc lang="pt">Libertadores e Sulamericana com jogos exclusivos.</desc>
     <length units="minutes">10800</length>
   </programme>
+  <programme start="20261213210000 -0300" stop="20261214000000 -0300" channel="Paramount+ 3">
+    <title lang="pt">Libertadores e Sulamericana</title>
+    <desc lang="pt">Libertadores e Sulamericana com jogos exclusivos.</desc>
+    <length units="minutes">10800</length>
+  </programme>
   <programme start="20261214000000 -0300" stop="20261214030000 -0300" channel="Paramount+ 3">
     <title lang="pt">Libertadores e Sulamericana</title>
     <desc lang="pt">Libertadores e Sulamericana com jogos exclusivos.</desc>
@@ -22087,6 +22178,11 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
     <length units="minutes">10800</length>
   </programme>
   <programme start="20261213180000 -0300" stop="20261213210000 -0300" channel="Paramount+ 4">
+    <title lang="pt">Libertadores e Sulamericana</title>
+    <desc lang="pt">Libertadores e Sulamericana com jogos exclusivos.</desc>
+    <length units="minutes">10800</length>
+  </programme>
+  <programme start="20261213210000 -0300" stop="20261214000000 -0300" channel="Paramount+ 4">
     <title lang="pt">Libertadores e Sulamericana</title>
     <desc lang="pt">Libertadores e Sulamericana com jogos exclusivos.</desc>
     <length units="minutes">10800</length>
@@ -23159,6 +23255,14 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
   </programme>
   <programme start="20261213220000 -0300" stop="20261213230000 -0300" channel="REDE GOSPEL">
     <title lang="pt">Show Especial - TBN</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <length units="minutes">3600</length>
+    <rating system="Brazil">
+      <value>[L]</value>
+    </rating>
+  </programme>
+  <programme start="20261213230000 -0300" stop="20261214000000 -0300" channel="REDE GOSPEL">
+    <title lang="pt">Culto Especial</title>
     <desc lang="pt">Sinopse não disponível.</desc>
     <length units="minutes">3600</length>
     <rating system="Brazil">
@@ -44021,15 +44125,6 @@ A entrega é na estação espacial internacional, mas não encontram o destinat�
       <value>[14]</value>
     </rating>
   </programme>
-  <programme start="20261212080000 -0300" stop="20261212093000 -0300" channel="X Sports_local">
-    <title lang="pt">CAMPEONATO SAUDITA: Al Ittihad x Al Ahli - COMPACTO</title>
-    <desc lang="pt">Os grandes duelos do Campeonato Saudita, com muita emoção, craques em campo, gols e disputas intensas em busca da vitória.</desc>
-  </programme>
-  <programme start="20261212093000 -0300" stop="20261212113500 -0300" channel="X Sports_local">
-    <title lang="pt">CAMPEONATO INGLÊS FEMININO: Chelsea x London City - ao vivo</title>
-    <desc lang="pt">FA Womens Super League: Duelo de estrelas do futebol feminino em partidas intensas e cheias de talento.</desc>
-    <category lang="en">live broadcast</category>
-  </programme>
   <programme start="20261212113500 -0300" stop="20261212132000 -0300" channel="X Sports_local">
     <title lang="pt">Bundesliga: Borussia Dortmund x Augsburg - ao vivo</title>
     <sub-title lang="pt">13ª Rodada</sub-title>
@@ -45345,11 +45440,11 @@ comercial.</desc>
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261213201112 -0300" stop="20261213204244 -0300" channel="bis">
+  <programme start="20261213201112 -0300" stop="20261213204324 -0300" channel="bis">
     <title lang="pt">Especial Prêmio Multishow.</title>
     <sub-title lang="pt">Prêmio Multishow - Especial 2026</sub-title>
     <desc lang="pt">Especial Melhores momentos Prêmio Multishow 2026.</desc>
-    <length units="minutes">31</length>
+    <length units="minutes">32</length>
     <rating system="Brazil">
       <value>[12]</value>
     </rating>
@@ -45372,7 +45467,7 @@ comercial.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261213214029 -0300" stop="20261213223636 -0300" channel="bis">
+  <programme start="20261213214028 -0300" stop="20261213223635 -0300" channel="bis">
     <title lang="pt">Palco Eletrônico</title>
     <sub-title lang="pt">Casa Bonita - Brisotti &amp; Viot</sub-title>
     <desc lang="pt">Confira a transmissão ao vivo do festival "Rock in Rio 2026" nos dias 4, 5, 6, 7, 11, 12 e 13 de setembro, diretamente da Cidade do Rock, no Rio de Janeiro, no Multishow.</desc>
@@ -45426,7 +45521,7 @@ comercial.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214004603 -0300" stop="20261214013232 -0300" channel="bis">
+  <programme start="20261214004602 -0300" stop="20261214013231 -0300" channel="bis">
     <title lang="pt">Vamos Tocar</title>
     <sub-title lang="pt">Hermeto Pascoal</sub-title>
     <desc lang="pt">Leo Gandelman recebe artistas nacionais em seu estúdio para tocarem grandes sucessos. Entre uma música e outra, Leo bate um papo com o convidado. Nesse episódio: Hermeto Pascoal</desc>
@@ -45444,25 +45539,25 @@ comercial.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214020518 -0300" stop="20261214023459 -0300" channel="bis">
+  <programme start="20261214020518 -0300" stop="20261214023648 -0300" channel="bis">
     <title lang="pt">Experimente.</title>
     <sub-title lang="pt">Maui</sub-title>
     <desc lang="pt">Sob o comando de Guilherme Guedes, a 18ª temporada do Experimente apresenta artistas e bandas que estão despontando no cenário musical brasileiro com entrevistas e performances musicais. Neste episódio conheça: Maui</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">31</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214023500 -0300" stop="20261214030459 -0300" channel="bis">
+  <programme start="20261214023650 -0300" stop="20261214030823 -0300" channel="bis">
     <title lang="pt">Especial Prêmio Multishow.</title>
     <sub-title lang="pt">Prêmio Multishow - Especial 2026</sub-title>
     <desc lang="pt">Especial Melhores momentos Prêmio Multishow 2026.</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">31</length>
     <rating system="Brazil">
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214030500 -0300" stop="20261214033259 -0300" channel="bis">
+  <programme start="20261214030827 -0300" stop="20261214033559 -0300" channel="bis">
     <title lang="pt">Depois Daquele Álbum</title>
     <sub-title lang="pt">Paulo Ricardo</sub-title>
     <desc lang="pt">A cada episódio um artista convidado toca seu álbum preferido de algum outro músico. Nesse episódio, Paulo Ricardo toca “Sticky Fingers” dos Rolling Stones. Ele comenta as músicas e conta o quanto o álbum o influenciou.</desc>
@@ -45471,16 +45566,16 @@ comercial.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214033300 -0300" stop="20261214040159 -0300" channel="bis">
+  <programme start="20261214033601 -0300" stop="20261214040346 -0300" channel="bis">
     <title lang="pt">Alerta Sessions.</title>
     <sub-title lang="pt">Victor Xamã</sub-title>
     <desc lang="pt">Alerta Sessions é uma série dedicada a novos artistas da música brasileira. Neste episódio, o manauara Victor Xamã nos apresenta a versatilidade poética presente em sua música.</desc>
-    <length units="minutes">28</length>
+    <length units="minutes">27</length>
     <rating system="Brazil">
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214040200 -0300" stop="20261214045059 -0300" channel="bis">
+  <programme start="20261214040348 -0300" stop="20261214045225 -0300" channel="bis">
     <title lang="pt">Great Songwriters</title>
     <desc lang="pt">Série com entrevistas e performances de compositores icônicos. Ep.03: o cantor e compositor canadense Paul Anka, autor de clássicos como "She's A Lady" e "My Way".
 </desc>
@@ -45489,10 +45584,10 @@ comercial.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214045100 -0300" stop="20261214053959 -0300" channel="bis">
+  <programme start="20261214045227 -0300" stop="20261214053959 -0300" channel="bis">
     <title lang="pt">Great Songwriters</title>
     <desc lang="pt">Série com entrevistas e performances de compositores icônicos. Ep.04: o cantor inglês Noel Gallagher, ex-líder do Oasis e autor de hits como "Don't Look Back in Anger".</desc>
-    <length units="minutes">48</length>
+    <length units="minutes">47</length>
     <rating system="Brazil">
       <value>[10]</value>
     </rating>
@@ -48140,7 +48235,7 @@ pensar a formação de uma estética Pop negra, a partir do protagonismo feminin
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261213181145 -0300" stop="20261213200142 -0300" channel="canal-brasil">
+  <programme start="20261213181145 -0300" stop="20261213200139 -0300" channel="canal-brasil">
     <title lang="pt">Filme 7 ANOS</title>
     <sub-title lang="pt">No Céu Da Pátria Nesse Instante</sub-title>
     <desc lang="pt">O filme acompanha de perto os meses turbulentos do período eleitoral que culminaram na invasão do Congresso Nacional, do Palácio do Planalto e do STF, no dia 8 de janeiro de 2023.</desc>
@@ -48167,7 +48262,7 @@ pensar a formação de uma estética Pop negra, a partir do protagonismo feminin
       <value>[14]</value>
     </rating>
   </programme>
-  <programme start="20261213205603 -0300" stop="20261213210152 -0300" channel="canal-brasil">
+  <programme start="20261213205603 -0300" stop="20261213210151 -0300" channel="canal-brasil">
     <title lang="pt">Arte Na Capa</title>
     <sub-title lang="pt">Segredo Do Meu Coração</sub-title>
     <desc lang="pt">Série mostra as histórias por trás de emblemáticas capas de discos brasileiros.</desc>
@@ -48195,7 +48290,7 @@ pensar a formação de uma estética Pop negra, a partir do protagonismo feminin
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261213234150 -0300" stop="20261214012202 -0300" channel="canal-brasil">
+  <programme start="20261213234149 -0300" stop="20261214012201 -0300" channel="canal-brasil">
     <title lang="pt">Filme</title>
     <sub-title lang="pt">Cinema, Aspirinas E Urubus</sub-title>
     <desc lang="pt">O alemão Johann atravessa o inóspito sertão brasileiro, vendendo frascos de Aspirinas e exibindo filmes sobre o produto. No trajeto, conhece Ranulpho, morador de uma pequena vila que passa a ajudá-lo.</desc>
@@ -48204,7 +48299,7 @@ pensar a formação de uma estética Pop negra, a partir do protagonismo feminin
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261213234150 -0300" stop="20261214012202 -0300" channel="canal-brasil">
+  <programme start="20261213234149 -0300" stop="20261214012201 -0300" channel="canal-brasil">
     <title lang="pt">Filme</title>
     <sub-title lang="pt">Cinema, Aspirinas E Urubus</sub-title>
     <desc lang="pt">O alemão Johann atravessa o inóspito sertão brasileiro, vendendo frascos de Aspirinas e exibindo filmes sobre o produto. No trajeto, conhece Ranulpho, morador de uma pequena vila que passa a ajudá-lo.</desc>
@@ -48213,7 +48308,7 @@ pensar a formação de uma estética Pop negra, a partir do protagonismo feminin
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261214012206 -0300" stop="20261214012710 -0300" channel="canal-brasil">
+  <programme start="20261214012205 -0300" stop="20261214012709 -0300" channel="canal-brasil">
     <title lang="pt">As Pragas</title>
     <sub-title lang="pt">Corinthians</sub-title>
     <desc lang="pt">As Pragas de Zé do Caixão.</desc>
@@ -48222,46 +48317,47 @@ pensar a formação de uma estética Pop negra, a partir do protagonismo feminin
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214012712 -0300" stop="20261214030059 -0300" channel="canal-brasil">
+  <programme start="20261214012712 -0300" stop="20261214030257 -0300" channel="canal-brasil">
     <title lang="pt">Filme</title>
     <sub-title lang="pt">Hoje Eu Queror Sozinho</sub-title>
     <desc lang="pt">Jogo de Volta - Leonardo, um adolescente cego, tenta lidar com a mãe superprotetora ao mesmo tempo em que busca sua própria independência. Quando Gabriel chega à cidade, novos sentimentos começam a surgir no garoto.</desc>
-    <length units="minutes">93</length>
+    <length units="minutes">95</length>
     <rating system="Brazil">
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214030100 -0300" stop="20261214030159 -0300" channel="canal-brasil">
+  <programme start="20261214030300 -0300" stop="20261214030642 -0300" channel="canal-brasil">
     <title lang="pt">Pílulas Espelho</title>
     <sub-title lang="pt">O Livro - Diário Íntimo (Lima Barreto)</sub-title>
     <desc lang="pt">Pílulas Espelho.</desc>
+    <length units="minutes">3</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214030500 -0300" stop="20261214043759 -0300" channel="canal-brasil">
+  <programme start="20261214030644 -0300" stop="20261214044300 -0300" channel="canal-brasil">
     <title lang="pt">Filme</title>
     <sub-title lang="pt">Possuídas Pelo Pecado</sub-title>
     <desc lang="pt">O milionário Leme é separado da esposa. Em sua casa ainda mora o ambicioso André. Leme só não imagina que André e sua ex-mulher são amantes e que planejam o seu assassinato.</desc>
-    <length units="minutes">92</length>
+    <length units="minutes">96</length>
     <rating system="Brazil">
       <value>[14]</value>
     </rating>
   </programme>
-  <programme start="20261214044100 -0300" stop="20261214044559 -0300" channel="canal-brasil">
+  <programme start="20261214044304 -0300" stop="20261214044659 -0300" channel="canal-brasil">
     <title lang="pt">As Pragas</title>
     <sub-title lang="pt">Flatulência</sub-title>
     <desc lang="pt">As Pragas de Zé do Caixão.</desc>
-    <length units="minutes">4</length>
+    <length units="minutes">3</length>
     <rating system="Brazil">
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214044500 -0300" stop="20261214060459 -0300" channel="canal-brasil">
+  <programme start="20261214044702 -0300" stop="20261214060959 -0300" channel="canal-brasil">
     <title lang="pt">Filme</title>
     <sub-title lang="pt">Santo Forte</sub-title>
     <desc lang="pt">O filme mostra formas de apropriação das religiões praticadas no Brasil. Para isso, investiga o cotidiano popular através das experiências de moradores da favela Vila Parque da Cidade (RJ).</desc>
-    <length units="minutes">79</length>
+    <length units="minutes">82</length>
     <rating system="Brazil">
       <value>[12]</value>
     </rating>
@@ -49907,7 +50003,7 @@ no Chile, e a outros lugares incríveis na Terra do Fogo, que marcaram sua vida 
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214020044 -0300" stop="20261214022659 -0300" channel="canal-off">
+  <programme start="20261214020043 -0300" stop="20261214022733 -0300" channel="canal-off">
     <title lang="pt">Mestres Do Movimento</title>
     <sub-title lang="pt">Mestre Bira da Ilha do Marajó</sub-title>
     <desc lang="pt">Vamos conhecer quatro mestres da capoeira, suas histórias, ensinamentos e trabalhos com a comunidade nos estados do Pará, Bahia e Pernambuco, no Brasil.​</desc>
@@ -49916,16 +50012,16 @@ no Chile, e a outros lugares incríveis na Terra do Fogo, que marcaram sua vida 
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214022700 -0300" stop="20261214025459 -0300" channel="canal-off">
+  <programme start="20261214022735 -0300" stop="20261214025608 -0300" channel="canal-off">
     <title lang="pt">Ninguém Me Domina</title>
     <sub-title lang="pt">Andrezinho Carioca</sub-title>
     <desc lang="pt">Paraplégico desde 2001, André desafiou limites no surfe, dança e voo livre, tornando-se o primeiro a voar solo no Brasil. Também se apresenta como artista de rua.</desc>
-    <length units="minutes">27</length>
+    <length units="minutes">28</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214025500 -0300" stop="20261214032159 -0300" channel="canal-off">
+  <programme start="20261214025611 -0300" stop="20261214032235 -0300" channel="canal-off">
     <title lang="pt">Caçadores De Marés</title>
     <sub-title lang="pt">Desbravando as ondas da Indonésia</sub-title>
     <desc lang="pt">As ondas crescem e o desafio aumenta. Serginho Laus vive o clímax da jornada na Indonésia, triunfando sobre a poderosa Bono em um dia de técnica, foco e superação.</desc>
@@ -49934,16 +50030,16 @@ no Chile, e a outros lugares incríveis na Terra do Fogo, que marcaram sua vida 
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214032200 -0300" stop="20261214040959 -0300" channel="canal-off">
+  <programme start="20261214032237 -0300" stop="20261214041127 -0300" channel="canal-off">
     <title lang="pt">Skate The World</title>
     <desc lang="pt">Na Tailândia, Mathieu vivencia uma cena vibrante e dinâmica, onde o forte espírito comunitário e a paixão pelo skate dão vida a iniciativas inspiradoras e cheias de criatividade.</desc>
-    <length units="minutes">47</length>
+    <length units="minutes">48</length>
     <episode-num system="xmltv_ns">.22.</episode-num>
     <rating system="Brazil">
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214041000 -0300" stop="20261214043659 -0300" channel="canal-off">
+  <programme start="20261214041130 -0300" stop="20261214043804 -0300" channel="canal-off">
     <title lang="pt">Mar E Música</title>
     <sub-title lang="pt">Vitor Kley</sub-title>
     <desc lang="pt">Encontramos com o surfista, músico e compositor Vitor Kley, que nos conta sobre sua relação com o surf e como ela afeta o processo de composição de suas músicas, como o hit O Sol.</desc>
@@ -49952,20 +50048,20 @@ no Chile, e a outros lugares incríveis na Terra do Fogo, que marcaram sua vida 
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214043700 -0300" stop="20261214050759 -0300" channel="canal-off">
+  <programme start="20261214043807 -0300" stop="20261214050758 -0300" channel="canal-off">
     <title lang="pt">Acelera, Letícia!</title>
     <sub-title lang="pt">A Corrida</sub-title>
     <desc lang="pt">Final - Leticia Bufoni acelera nas etapas finais da Porsche Cup, concilia sua faceta de empresária e celebra o retorno às origens ao lado da família no Guarujá.</desc>
-    <length units="minutes">30</length>
+    <length units="minutes">29</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214050800 -0300" stop="20261214053859 -0300" channel="canal-off">
+  <programme start="20261214050800 -0300" stop="20261214053938 -0300" channel="canal-off">
     <title lang="pt">Respira E Se Inspira</title>
     <sub-title lang="pt">Está tudo bem não estar bem</sub-title>
     <desc lang="pt">Milla nos convida a refletir sobre a habilidade de estarmos presentes quando as coisas não vão bem e mostra a ligação entre a prática da yoga e a resiliência.</desc>
-    <length units="minutes">30</length>
+    <length units="minutes">31</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
@@ -51721,20 +51817,20 @@ Fernando de Noronha, marcante em sua vida e fundamental para sua carreira.</desc
     <category lang="en">sports (general)</category>
     <previously-shown/>
   </programme>
-  <programme start="20261213174912 -0300" stop="20261213192834 -0300" channel="combate">
+  <programme start="20261213174912 -0300" stop="20261213192830 -0300" channel="combate">
     <title lang="pt">Power Slap: 28</title>
     <desc lang="pt">Frente a frente, os competidores encaram disputas de tapa na cara em confrontos marcados por força, resistência e muita tensão.
 É Power Slap, no Combate!</desc>
     <length units="minutes">99</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261213192835 -0300" stop="20261213221633 -0300" channel="combate">
+  <programme start="20261213192835 -0300" stop="20261213221632 -0300" channel="combate">
     <title lang="pt">UFC BJJ: 14</title>
     <desc lang="pt">Competição de jiu-jítsu que reúne atletas de alto nível em combates que valorizam a técnica, a estratégia e a habilidade no grappling.</desc>
     <length units="minutes">167</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261213221635 -0300" stop="20261213222912 -0300" channel="combate">
+  <programme start="20261213221635 -0300" stop="20261213222911 -0300" channel="combate">
     <title lang="pt">Faixa Digital: Tops Fms: Melhores Nocautes</title>
     <desc lang="pt">Tops Fms: Melhores Nocautes</desc>
     <length units="minutes">12</length>
@@ -51769,16 +51865,28 @@ Fernando de Noronha, marcante em sua vida e fundamental para sua carreira.</desc
     <length units="minutes">170</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214044617 -0300" stop="20261214071303 -0300" channel="combate">
+  <programme start="20261214044617 -0300" stop="20261214071407 -0300" channel="combate">
     <title lang="pt">Bare Knuckle: 97</title>
     <desc lang="pt">Evento que reúne atletas em disputas de boxe sem luvas. A competição combina técnica, estratégia e intensidade, proporcionando ao público uma experiência dinâmica e marcada por grandes desafios no ringue.</desc>
-    <length units="minutes">146</length>
+    <length units="minutes">147</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214075000 -0300" stop="20261214084959 -0300" channel="combate">
+  <programme start="20261214071411 -0300" stop="20261214081730 -0300" channel="combate">
     <title lang="pt">Podcast: Mundo Da Luta - Ep.18</title>
     <desc lang="pt">Notícias, análises, entrevistas e os principais destaques do universo das artes marciais, com informações e bastidores dos grandes eventos de luta.</desc>
-    <length units="minutes">59</length>
+    <length units="minutes">63</length>
+    <category lang="en">sports (general)</category>
+  </programme>
+  <programme start="20261214081732 -0300" stop="20261214083003 -0300" channel="combate">
+    <title lang="pt">Faixa Digital: Baú Do Combate - Vmb</title>
+    <desc lang="pt">Baú Do Combate - Vmb</desc>
+    <length units="minutes">12</length>
+    <category lang="en">sports (general)</category>
+  </programme>
+  <programme start="20261214083006 -0300" stop="20261214084959 -0300" channel="combate">
+    <title lang="pt">Mfc: Master Fight Championship: MFC - Master Fight Championship</title>
+    <desc lang="pt">Prepare-se para grandes confrontos no MFC! Lutadores entram no octógono em busca da vitória, protagonizando duelos intensos e muita emoção.</desc>
+    <length units="minutes">19</length>
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261214085000 -0300" stop="20261214085959 -0300" channel="combate">
@@ -55416,78 +55524,78 @@ A bordo do Gaia no rio Arapiuns, Eduardo Navarro, da USP, ensina e preserva o Nh
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214011815 -0300" stop="20261214014459 -0300" channel="futura">
+  <programme start="20261214011814 -0300" stop="20261214014907 -0300" channel="futura">
     <title lang="pt">Àgbára Dúdú</title>
     <sub-title lang="pt">Nzo Onimboyá: Onde o Sol Nasce e as Águas se Encontram</sub-title>
     <desc lang="pt">Na Festa das Frutas, Mãe Angélica celebra a cultura bantu e a memória de Makota Valdina. Ancestralidade viva, saber preservado, futuro em curso.	</desc>
-    <length units="minutes">26</length>
+    <length units="minutes">30</length>
     <episode-num system="xmltv_ns">1..</episode-num>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214014500 -0300" stop="20261214021459 -0300" channel="futura">
+  <programme start="20261214014909 -0300" stop="20261214021705 -0300" channel="futura">
     <title lang="pt">Negros Em Foco</title>
     <sub-title lang="pt">Mercado de Rádio e Podcast para Negros e feito por Negros</sub-title>
     <desc lang="pt">Com a evolução tecnológica, rádio e podcasts ganham novos formatos e públicos. Nesse cenário, qual é o espaço e a visibilidade de criadores de conteúdo negros?</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">27</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214021500 -0300" stop="20261214024459 -0300" channel="futura">
+  <programme start="20261214021708 -0300" stop="20261214024337 -0300" channel="futura">
     <title lang="pt">Rios De Encantarias</title>
     <sub-title lang="pt">Círio de Santo Antônio e a Fé que Brilha nas Águas</sub-title>
     <desc lang="pt">Em Oriximiná, Lia Sophia acompanha o Círio de Santo Antônio no rio Trombetas. Entre barcos iluminados, fé e tradições quilombolas, ribeirinhas e católicas, o episódio celebra a memória e o encantamento amazônico.</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">26</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214024500 -0300" stop="20261214031459 -0300" channel="futura">
+  <programme start="20261214024338 -0300" stop="20261214031544 -0300" channel="futura">
     <title lang="pt">Pequenas Empresas &amp; Grandes Ne</title>
     <sub-title lang="pt">Pequenas Empresas Grandes Negócios</sub-title>
     <desc lang="pt">O programa traça um perfil do microempresário brasileiro, mostra como funcionam pequenos empreendimentos e apresenta soluções criativas para problemas.</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">32</length>
   </programme>
-  <programme start="20261214031500 -0300" stop="20261214034459 -0300" channel="futura">
+  <programme start="20261214031546 -0300" stop="20261214034214 -0300" channel="futura">
     <title lang="pt">Somos Museus</title>
     <sub-title lang="pt">Somos ⁠Coexistência</sub-title>
     <desc lang="pt">A presença de mulheres e pessoas LGBTQIAPN+ empoderam os museus. O episódio revela como essas trajetórias dialogam com os desafios contemporâneos da diversidade, representatividade e equidade.	</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">26</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214034500 -0300" stop="20261214035959 -0300" channel="futura">
+  <programme start="20261214034216 -0300" stop="20261214040115 -0300" channel="futura">
     <title lang="pt">Desafio Nas Escolas</title>
     <sub-title lang="pt">Apresentação de Teatro - EM Marechal Esperidião Rosas</sub-title>
     <desc lang="pt">A escola utiliza o teatro como ferramenta de expressão e criatividade. Os estudantes terão que criar e levar uma apresentação ao palco do 14º FESTU, um dos maiores festivais de teatro do Brasil.</desc>
-    <length units="minutes">14</length>
+    <length units="minutes">18</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214040000 -0300" stop="20261214042959 -0300" channel="futura">
+  <programme start="20261214040117 -0300" stop="20261214043212 -0300" channel="futura">
     <title lang="pt">Conexão</title>
     <sub-title lang="pt">Câncer Colorretal e Prevenção de Enchentes</sub-title>
     <desc lang="pt">No Dia Nacional de Combate ao Câncer Colorretal, o Conexão aborda conscientização, diagnóstico e prevenção da doença. Ainda, entenda o trabalho de prevenção de enchentes no Centro de Operações do RJ e a tradução da meteorologia para linguagem da TV.</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">30</length>
   </programme>
-  <programme start="20261214043000 -0300" stop="20261214045959 -0300" channel="futura">
+  <programme start="20261214043214 -0300" stop="20261214050531 -0300" channel="futura">
     <title lang="pt">Mutirão Saúde</title>
     <sub-title lang="pt">Jhennyfer</sub-title>
     <desc lang="pt">Apresentado por Luana Xavier e por uma equipe multidisciplinar, a série busca contribuir na saúde física e mental de seus participantes para alcançar uma melhor qualidade de vida.</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">33</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214050000 -0300" stop="20261214052959 -0300" channel="futura">
+  <programme start="20261214050533 -0300" stop="20261214052959 -0300" channel="futura">
     <title lang="pt">Brasil Da Paz</title>
     <sub-title lang="pt">Políticas Públicas</sub-title>
     <desc lang="pt">Brasil da Paz mergulha no movimento da Cultura de Paz no Brasil, que promete romper com a injustiça estrutural na sociedade, onde valores como empatia, solidariedade, cooperação e a não-violência ganham espaço como ferramentas eficazes para um bem-estar coletivo.</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">24</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
@@ -57919,13 +58027,13 @@ realizadas a partir do estudo de suas obras.</desc>
     <length units="minutes">23</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213183754 -0300" stop="20261213214757 -0300" channel="ge-tv">
+  <programme start="20261213183754 -0300" stop="20261213213537 -0300" channel="ge-tv">
     <title lang="pt">NFL: New York Giants x Seattle Seahawks - ao vivo</title>
     <desc lang="pt">A NFL está de volta! E chegou a hora de viver cada jogada, vibrar com os touchdowns e acompanhar o talento das grandes estrelas. Viva a NFL!</desc>
-    <length units="minutes">190</length>
+    <length units="minutes">177</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213215048 -0300" stop="20261214003052 -0300" channel="ge-tv">
+  <programme start="20261213213544 -0300" stop="20261214001548 -0300" channel="ge-tv">
     <title lang="pt">VT - NFL: Minnesota Vikings x New England Patriots</title>
     <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. É a NFL no sportv.
 </desc>
@@ -57933,7 +58041,7 @@ realizadas a partir do estudo de suas obras.</desc>
     <category lang="en">team sports</category>
     <previously-shown/>
   </programme>
-  <programme start="20261213215048 -0300" stop="20261214003052 -0300" channel="ge-tv">
+  <programme start="20261213213544 -0300" stop="20261214001548 -0300" channel="ge-tv">
     <title lang="pt">VT - NFL: Minnesota Vikings x New England Patriots</title>
     <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. É a NFL no sportv.
 </desc>
@@ -57941,28 +58049,28 @@ realizadas a partir do estudo de suas obras.</desc>
     <category lang="en">team sports</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214003058 -0300" stop="20261214032959 -0300" channel="ge-tv">
+  <programme start="20261214001554 -0300" stop="20261214025759 -0300" channel="ge-tv">
     <title lang="pt">VT - NFL: Buffalo Bills x New England Patriots - Semana 13</title>
     <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. É a NFL no sportv.
 </desc>
-    <length units="minutes">179</length>
+    <length units="minutes">162</length>
     <category lang="en">team sports</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214033000 -0300" stop="20261214052959 -0300" channel="ge-tv">
+  <programme start="20261214025805 -0300" stop="20261214044234 -0300" channel="ge-tv">
     <title lang="pt">VT - Amistoso Internacional: Japão x Brasil</title>
     <sub-title lang="pt">Hiroshima, Japão</sub-title>
     <desc lang="pt">Assista mais um jogo de tirar o fôlego no Amistoso Internacional de Futebol Feminino, aqui no sportv!
 </desc>
-    <length units="minutes">119</length>
+    <length units="minutes">104</length>
     <category lang="en">football/soccer</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214053000 -0300" stop="20261214055959 -0300" channel="ge-tv">
+  <programme start="20261214044238 -0300" stop="20261214060916 -0300" channel="ge-tv">
     <title lang="pt">Giro da Rodada: Brasileirão 2026</title>
     <sub-title lang="pt">38ª Rodada</sub-title>
     <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">86</length>
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261214060000 -0300" stop="20261214065959 -0300" channel="ge-tv">
@@ -58125,42 +58233,6 @@ realizadas a partir do estudo de suas obras.</desc>
     <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. É a NFL no sportv.
 </desc>
     <length units="minutes">179</length>
-    <category lang="en">live broadcast</category>
-  </programme>
-  <programme start="20261213100000 -0300" stop="20261213142959 -0300" channel="ge-tv-extra">
-    <title lang="pt">Uts: Gotemburgo, Suécia - ao vivo</title>
-    <sub-title lang="pt">Finais</sub-title>
-    <desc lang="pt">Um formato inovador transforma o tênis em partidas mais rápidas, intensas e cheias de emoção do primeiro ao último ponto. Acompanhe o UTS aqui no sportv!
-</desc>
-    <length units="minutes">269</length>
-    <category lang="en">live broadcast</category>
-  </programme>
-  <programme start="20261213160000 -0300" stop="20261213175959 -0300" channel="ge-tv-extra">
-    <title lang="pt">Mundial de Clubes de Vôlei Feminino: Disputa De 3º Lugar - ao vivo</title>
-    <desc lang="pt">Os maiores clubes do planeta entram em quadra em busca da glória máxima do vôlei feminino. É o Mundial de Clubes Feminino de Vôlei!
-</desc>
-    <length units="minutes">119</length>
-    <category lang="en">live broadcast</category>
-  </programme>
-  <programme start="20261213193000 -0300" stop="20261213195959 -0300" channel="ge-tv-extra">
-    <title lang="pt">Pré-jogo: Vôlei Feminino - ao vivo</title>
-    <sub-title lang="pt">Final</sub-title>
-    <desc lang="pt">É hora de analisar. Você confere as últimas informações, escalações, análises táticas, destaques individuais e o clima dentro e fora de campo.</desc>
-    <length units="minutes">29</length>
-    <category lang="en">live broadcast</category>
-  </programme>
-  <programme start="20261213200000 -0300" stop="20261213215959 -0300" channel="ge-tv-extra">
-    <title lang="pt">Mundial de Clubes de Vôlei Feminino - ao vivo</title>
-    <sub-title lang="pt">Final</sub-title>
-    <desc lang="pt">Os maiores clubes do planeta entram em quadra em busca da glória máxima do vôlei feminino. É o Mundial de Clubes Feminino de Vôlei!
-</desc>
-    <length units="minutes">119</length>
-    <category lang="en">live broadcast</category>
-  </programme>
-  <programme start="20261214203000 -0300" stop="20261214222959 -0300" channel="ge-tv-extra">
-    <title lang="pt">Panela sportv - ao vivo</title>
-    <desc lang="pt">Toda segunda-feira, Fred Bruno apresenta o Panela sportv de uma forma descontraída sobre a rodada do Brasileirão. Com André Balada como convidado fixo, o programa traz uma resenha leve e dinâmica.</desc>
-    <length units="minutes">119</length>
     <category lang="en">live broadcast</category>
   </programme>
   <programme start="20261212230000 -0300" stop="20261213002959 -0300" channel="globonews">
@@ -59015,33 +59087,33 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214013208 -0300" stop="20261214022259 -0300" channel="globoplay-novelas">
+  <programme start="20261214013208 -0300" stop="20261214022343 -0300" channel="globoplay-novelas">
     <title lang="pt">A Força Do Querer</title>
     <desc lang="pt">Zeca fica impressionado com Jeiza lutando. A proximidade de Eugênio e Irene vira assunto. Bibi encontra uma pessoa de seu passado. Zeca se surpreende com novo trabalho de Ritinha.</desc>
-    <length units="minutes">50</length>
+    <length units="minutes">51</length>
     <rating system="Brazil">
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214022300 -0300" stop="20261214030059 -0300" channel="globoplay-novelas">
+  <programme start="20261214022347 -0300" stop="20261214030149 -0300" channel="globoplay-novelas">
     <title lang="pt">Feliz</title>
     <sub-title lang="pt">Final</sub-title>
     <desc lang="pt">Débora faz uma série de exigências para seu casamento. Rodrigo se preocupa com o custo do seu plano. Wagner encontra Marina chorando pela rua. Suzy desiste de ligar para Paulo.</desc>
-    <length units="minutes">37</length>
+    <length units="minutes">38</length>
     <rating system="Brazil">
       <value>[10]</value>
     </rating>
   </programme>
-  <programme start="20261214030100 -0300" stop="20261214033659 -0300" channel="globoplay-novelas">
+  <programme start="20261214030152 -0300" stop="20261214033814 -0300" channel="globoplay-novelas">
     <title lang="pt">Feliz</title>
     <sub-title lang="pt">Final</sub-title>
     <desc lang="pt">Guto acusa Serginho de ter contado seu plano para Débora. Chega o dia de César colocar em ação o seu plano. Débora tem uma conversa difícil com Maria Luiza.</desc>
-    <length units="minutes">35</length>
+    <length units="minutes">36</length>
     <rating system="Brazil">
       <value>[10]</value>
     </rating>
   </programme>
-  <programme start="20261214033700 -0300" stop="20261214041259 -0300" channel="globoplay-novelas">
+  <programme start="20261214033818 -0300" stop="20261214041346 -0300" channel="globoplay-novelas">
     <title lang="pt">Feliz</title>
     <sub-title lang="pt">Final</sub-title>
     <desc lang="pt">Maria Luiza recebe a notícia do acidente de César. Toda a família do empresário se reúne no local do acidente para confirmar a notícia. Kátia tem uma conversa séria com Augusta.</desc>
@@ -59050,7 +59122,7 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[10]</value>
     </rating>
   </programme>
-  <programme start="20261214041300 -0300" stop="20261214044859 -0300" channel="globoplay-novelas">
+  <programme start="20261214041350 -0300" stop="20261214044938 -0300" channel="globoplay-novelas">
     <title lang="pt">Feliz</title>
     <sub-title lang="pt">Final</sub-title>
     <desc lang="pt">Todos ficam arrasados com o acidente de César, com a exceção de Marina, que comemora a notícia. Mirtô e Leandro voltam de viagem e o clima pesa com a reação de Débora.</desc>
@@ -59059,20 +59131,20 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[10]</value>
     </rating>
   </programme>
-  <programme start="20261214044900 -0300" stop="20261214052259 -0300" channel="globoplay-novelas">
+  <programme start="20261214044941 -0300" stop="20261214052402 -0300" channel="globoplay-novelas">
     <title lang="pt">Feliz</title>
     <sub-title lang="pt">Final</sub-title>
     <desc lang="pt">Rodrigo fica enciumado. O gato de Jandira foge e para nas mãos de Sinhá. Jandira chama Wagner para sua casa, apenas para fofocar. Débora fica pensativa sobre seu casamento.</desc>
-    <length units="minutes">33</length>
+    <length units="minutes">34</length>
     <rating system="Brazil">
       <value>[10]</value>
     </rating>
   </programme>
-  <programme start="20261214052300 -0300" stop="20261214060059 -0300" channel="globoplay-novelas">
+  <programme start="20261214052406 -0300" stop="20261214055959 -0300" channel="globoplay-novelas">
     <title lang="pt">Feliz</title>
     <sub-title lang="pt">Final</sub-title>
     <desc lang="pt">Rodrigo discute com Débora. Leandro descobre um segredo de Rodrigo. Rodrigo acusa Débora de estar dando em cima do Dr. Wagner. Gastão leva Antônio até a casa da filha dele.</desc>
-    <length units="minutes">37</length>
+    <length units="minutes">35</length>
     <rating system="Brazil">
       <value>[10]</value>
     </rating>
@@ -60706,7 +60778,7 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214002959 -0300" stop="20261214005247 -0300" channel="gloob">
+  <programme start="20261214002958 -0300" stop="20261214005246 -0300" channel="gloob">
     <title lang="pt">Miraculous – As Aventuras De L</title>
     <sub-title lang="pt">Sr. Pombo</sub-title>
     <desc lang="pt">Sr. Ramier adora alimentar os pombos, porém os guardas do parque não o permitem mais. Ele se torna Sr. Pombo, desejando transformar Paris em uma reserva natural para essas aves.</desc>
@@ -60742,17 +60814,17 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214020146 -0300" stop="20261214022129 -0300" channel="gloob">
+  <programme start="20261214020146 -0300" stop="20261214022429 -0300" channel="gloob">
     <title lang="pt">Miraculous – As Aventuras De L</title>
     <sub-title lang="pt">Ilustrador Do Mal</sub-title>
     <desc lang="pt">Ladybug precisa parar o Ilustrador do Mal, um menino que quer se vingar de Chloé.
 </desc>
-    <length units="minutes">19</length>
+    <length units="minutes">22</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214022130 -0300" stop="20261214024359 -0300" channel="gloob">
+  <programme start="20261214022432 -0300" stop="20261214024708 -0300" channel="gloob">
     <title lang="pt">Miraculous – As Aventuras De L</title>
     <sub-title lang="pt">Cupido Negro</sub-title>
     <desc lang="pt">É dia dos namorados! Marinette está determinada a confessar seu amor por Adrien, enquanto Kim confessa seu amor por Chloé. Rejeitado por ela, Kim se transforma em cupido negro.</desc>
@@ -60761,26 +60833,26 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214024400 -0300" stop="20261214030629 -0300" channel="gloob">
+  <programme start="20261214024711 -0300" stop="20261214030910 -0300" channel="gloob">
     <title lang="pt">Miraculous – As Aventuras De L</title>
     <sub-title lang="pt">Horrificador</sub-title>
     <desc lang="pt">A turma de Marinette precisa fazer um pequeno filme de terror para um festival. Porém, Mylène deixa o palco e é transformada em um monstro que se alimenta com o medo que causa nos outros.
 </desc>
-    <length units="minutes">22</length>
+    <length units="minutes">21</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214030630 -0300" stop="20261214031829 -0300" channel="gloob">
+  <programme start="20261214030912 -0300" stop="20261214032126 -0300" channel="gloob">
     <title lang="pt">Tara Duncan</title>
     <sub-title lang="pt">A Planta Cameliana</sub-title>
     <desc lang="pt">Tara está ansiosa para transformar seu avô de volta à sua forma humana. Uma suposta planta milagrosa  acaba sendo um truque e os leva diretamente a uma armadilha.</desc>
-    <length units="minutes">11</length>
+    <length units="minutes">12</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214031830 -0300" stop="20261214033029 -0300" channel="gloob">
+  <programme start="20261214032128 -0300" stop="20261214033257 -0300" channel="gloob">
     <title lang="pt">Tara Duncan</title>
     <sub-title lang="pt">Os Spatchoons</sub-title>
     <desc lang="pt">Tara e seus amigos descobrem que os Spatchoons estão sendo alvo dos Soldados do Medo. Eles decidem buscar ajuda com Joe, O Criador e confrontar o Magister.</desc>
@@ -60789,16 +60861,16 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214033030 -0300" stop="20261214034229 -0300" channel="gloob">
+  <programme start="20261214033259 -0300" stop="20261214034514 -0300" channel="gloob">
     <title lang="pt">Tara Duncan</title>
     <sub-title lang="pt">O Reino dos Centauros</sub-title>
     <desc lang="pt">Mestre Chem apresenta a equipe dos centauros para os heróis. Acreditando que isso pode ajudá-la a transformar seu avô em um humano, Tara cai em uma armadilha!</desc>
-    <length units="minutes">11</length>
+    <length units="minutes">12</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214034230 -0300" stop="20261214035429 -0300" channel="gloob">
+  <programme start="20261214034515 -0300" stop="20261214035644 -0300" channel="gloob">
     <title lang="pt">Tara Duncan</title>
     <sub-title lang="pt">A Anã Guerreira</sub-title>
     <desc lang="pt">Xandiar, o capitão dos guardas, desafia Cal. O aprendiz tem a ideia de pedir ajuda a Fafnir, um gnomo com uma personalidade forte, que se juntará ao grupo da magia.</desc>
@@ -60807,7 +60879,7 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214035430 -0300" stop="20261214040629 -0300" channel="gloob">
+  <programme start="20261214035646 -0300" stop="20261214040819 -0300" channel="gloob">
     <title lang="pt">Tara Duncan</title>
     <sub-title lang="pt">Conhecendo os Ídolos</sub-title>
     <desc lang="pt">Os Magicazes estão passando por Tingal. Tara e seus amigos estão tão empolgados em receber os músicos no palácio, mas o show não vai como planejado.</desc>
@@ -60816,7 +60888,7 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214040630 -0300" stop="20261214043459 -0300" channel="gloob">
+  <programme start="20261214040822 -0300" stop="20261214043633 -0300" channel="gloob">
     <title lang="pt">Escola De Gênios</title>
     <sub-title lang="pt">: A Missão</sub-title>
     <desc lang="pt">Com a ajuda de Klaus, os gênios vão até a empresa de Plínio. Eles tentam executar o arriscado plano para recuperar o exoesqueleto e levar a tempo para apresentação de Maju. Isaac e Tesla se beijam.</desc>
@@ -60825,7 +60897,7 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214043500 -0300" stop="20261214045929 -0300" channel="gloob">
+  <programme start="20261214043636 -0300" stop="20261214050110 -0300" channel="gloob">
     <title lang="pt">Escola De Gênios</title>
     <sub-title lang="pt">Universos Paralelos</sub-title>
     <desc lang="pt">A temporada começa em um universo paralelo. Guto é o MC Togu e a Drica até aparece como youtuber. Nessa confusão, entre universo real e paralelo, chega uma nova aluna na EDG: Zazá.</desc>
@@ -60834,11 +60906,11 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214045930 -0300" stop="20261214052529 -0300" channel="gloob">
+  <programme start="20261214050112 -0300" stop="20261214052529 -0300" channel="gloob">
     <title lang="pt">Bugados</title>
     <sub-title lang="pt">O Bug da Astromina</sub-title>
     <desc lang="pt">Carol quer ganhar o concurso do canal da Astromina para ir numa viagem à Lua. Glinda suspeita que tem algo muito errado nessa história.</desc>
-    <length units="minutes">25</length>
+    <length units="minutes">24</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
@@ -64675,7 +64747,7 @@ distância.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261213210104 -0300" stop="20261213211252 -0300" channel="gloobinho">
+  <programme start="20261213210103 -0300" stop="20261213211251 -0300" channel="gloobinho">
     <title lang="pt">Meu Amigãozão</title>
     <sub-title lang="pt">O Queridinho da Vovó</sub-title>
     <desc lang="pt">Yuri vai visitar a vovó com a turma, mas nota que ela dá a mesma atenção para todos, e vai atrás de um lugar só para ele!</desc>
@@ -64837,7 +64909,7 @@ distância.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261213221400 -0300" stop="20261213221654 -0300" channel="gloobinho">
+  <programme start="20261213221359 -0300" stop="20261213221653 -0300" channel="gloobinho">
     <title lang="pt">Cocomelon</title>
     <sub-title lang="pt">Tudo em seu lugar</sub-title>
     <desc lang="pt">Já nos divertimos muito hoje, mas agora é hora de limpar a bagunça que fizemos! Vamos cantar juntos.</desc>
@@ -64864,7 +64936,7 @@ distância.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261213222245 -0300" stop="20261213222624 -0300" channel="gloobinho">
+  <programme start="20261213222244 -0300" stop="20261213222623 -0300" channel="gloobinho">
     <title lang="pt">Cocomelon</title>
     <sub-title lang="pt">Dividir</sub-title>
     <desc lang="pt">Compartilhar é uma ótima maneira de cuidar das pessoas ao seu redor e de se divertir! Vamos compartilhar juntos!</desc>
@@ -64900,7 +64972,7 @@ distância.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261213223540 -0300" stop="20261213223920 -0300" channel="gloobinho">
+  <programme start="20261213223539 -0300" stop="20261213223919 -0300" channel="gloobinho">
     <title lang="pt">Cocomelon</title>
     <sub-title lang="pt">As rodas do ônibus</sub-title>
     <desc lang="pt">Vamos viajar juntos e pular no ônibus por toda a cidade conhecendo novos lugares.</desc>
@@ -64936,7 +65008,7 @@ distância.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261213224858 -0300" stop="20261213225606 -0300" channel="gloobinho">
+  <programme start="20261213224857 -0300" stop="20261213225605 -0300" channel="gloobinho">
     <title lang="pt">Vamos Brincar</title>
     <sub-title lang="pt">O Pãozinho</sub-title>
     <desc lang="pt">A Turma aprende a fazer pãezinhos com o pai de Mônica, mas Magali se desespera ao saber que a massa precisa descansar por uma hora. Com tanta fome, como ela conseguirá esperar?</desc>
@@ -65044,7 +65116,7 @@ distância.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214000414 -0300" stop="20261214001003 -0300" channel="gloobinho">
+  <programme start="20261214000413 -0300" stop="20261214001002 -0300" channel="gloobinho">
     <title lang="pt">Conta Comigo</title>
     <sub-title lang="pt">Mobi Espantalho</sub-title>
     <desc lang="pt">Na fazenda do Tio Abel, Moby fica de guardião das sementes recém-plantadas, que os corvos adoram.</desc>
@@ -65107,7 +65179,7 @@ distância.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214012613 -0300" stop="20261214013702 -0300" channel="gloobinho">
+  <programme start="20261214012612 -0300" stop="20261214013701 -0300" channel="gloobinho">
     <title lang="pt">Milo</title>
     <sub-title lang="pt">O Cineasta</sub-title>
     <desc lang="pt">Milo e seus amigos estão animados para ajudarem Vincent Verona a dirigir seu filme de super-herói. Mas os três fazem mudanças no roteiro, e a história pode virar uma catástrofe!
@@ -65135,7 +65207,7 @@ distância.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214015845 -0300" stop="20261214020404 -0300" channel="gloobinho">
+  <programme start="20261214015844 -0300" stop="20261214020403 -0300" channel="gloobinho">
     <title lang="pt">Mya Go</title>
     <sub-title lang="pt">Praia</sub-title>
     <desc lang="pt">A Família Go vai à praia. Está frio, mas o Papai Go adora ter o lugar todo para ele! Depois da diversão, é hora de ir para casa, mas onde estão as chaves do carro?</desc>
@@ -65144,181 +65216,175 @@ distância.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214020405 -0300" stop="20261214021959 -0300" channel="gloobinho">
+  <programme start="20261214020405 -0300" stop="20261214020924 -0300" channel="gloobinho">
     <title lang="pt">Mya Go</title>
     <sub-title lang="pt">Férias</sub-title>
     <desc lang="pt">A Família Go está se preparando para sair de férias! Mas Sammy não está muito animado, porque não quer deixar o Escavador. Será que a Mamãe Go tem uma solução?</desc>
-    <length units="minutes">15</length>
+    <length units="minutes">5</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214022000 -0300" stop="20261214022959 -0300" channel="gloobinho">
+  <programme start="20261214020926 -0300" stop="20261214022114 -0300" channel="gloobinho">
+    <title lang="pt">Meu Amigãozão</title>
+    <sub-title lang="pt">Cabeleira das Cavernas</sub-title>
+    <desc lang="pt">Matt tem que cortar o cabelo e fica apavorado. É melhor deixar o cabelo crescer para sempre, como os homens das cavernas!</desc>
+    <length units="minutes">11</length>
+    <rating system="Brazil">
+      <value>[L]</value>
+    </rating>
+  </programme>
+  <programme start="20261214022116 -0300" stop="20261214023305 -0300" channel="gloobinho">
+    <title lang="pt">Meu Amigãozão</title>
+    <sub-title lang="pt">Fiz Besteira</sub-title>
+    <desc lang="pt">A professora dá um bilhete fechado para Matt entregar aos pais. Ele prefere sumir com a carta!</desc>
+    <length units="minutes">11</length>
+    <rating system="Brazil">
+      <value>[L]</value>
+    </rating>
+  </programme>
+  <programme start="20261214023306 -0300" stop="20261214025548 -0300" channel="gloobinho">
+    <title lang="pt">Madagascar: Pequenos Selvagens</title>
+    <sub-title lang="pt">A Última Camada de Pelo</sub-title>
+    <desc lang="pt">Sentindo os amigos seguirem caminhos diferentes, Alex teme ficar para trás. Em uma aventura extravagante, descobre que a amizade resiste às mudanças da vida.</desc>
+    <length units="minutes">22</length>
+    <rating system="Brazil">
+      <value>[L]</value>
+    </rating>
+  </programme>
+  <programme start="20261214025551 -0300" stop="20261214030725 -0300" channel="gloobinho">
     <title lang="pt">Alice &amp; Lewis</title>
     <sub-title lang="pt">País das Maravilhas de Ponta-Cabeça</sub-title>
     <desc lang="pt">A Rainha manda capturar Inverso para que seus potes vazios de geleia fiquem cheios e seus bolinhos fiquem grandes. Mas ela usa as cartas erradas!</desc>
-    <length units="minutes">9</length>
+    <length units="minutes">11</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214023000 -0300" stop="20261214023959 -0300" channel="gloobinho">
+  <programme start="20261214030727 -0300" stop="20261214031902 -0300" channel="gloobinho">
     <title lang="pt">Alice &amp; Lewis</title>
     <sub-title lang="pt">Shh! É Segredo.</sub-title>
     <desc lang="pt">Alice está irritada! Carole e Bastien escondem algo dela. E quando ela vai para o País das Maravilhas, descobre que Lewis também tem um segredo.</desc>
-    <length units="minutes">9</length>
+    <length units="minutes">11</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214024000 -0300" stop="20261214024959 -0300" channel="gloobinho">
+  <programme start="20261214031904 -0300" stop="20261214033038 -0300" channel="gloobinho">
     <title lang="pt">Alice &amp; Lewis</title>
     <sub-title lang="pt">E Ação!</sub-title>
     <desc lang="pt">Alice sugere que ela e Lewis façam um filme como presente de aniversário para os Gêmeos. Tudo vai bem até que a Rainha decide se envolver no projeto.</desc>
-    <length units="minutes">9</length>
+    <length units="minutes">11</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214030000 -0300" stop="20261214030459 -0300" channel="gloobinho">
+  <programme start="20261214033040 -0300" stop="20261214033742 -0300" channel="gloobinho">
     <title lang="pt">Oi, Duggee!</title>
     <sub-title lang="pt">Duggee E O Distintivo De Primeiros Socorros</sub-title>
     <desc lang="pt">Os escoteiros estão brincando quando Tag cai e bate em seu joelho. Duggee tem seu distintivo de primeiros socorros, então ele pode enfaixar o Tag. Os escoteiros pedem para ajudar.
 </desc>
-    <length units="minutes">4</length>
+    <length units="minutes">7</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214030500 -0300" stop="20261214030959 -0300" channel="gloobinho">
+  <programme start="20261214033743 -0300" stop="20261214034445 -0300" channel="gloobinho">
     <title lang="pt">Oi, Duggee!</title>
     <sub-title lang="pt">Duggee E O Distintivo Das Bolhas</sub-title>
     <desc lang="pt">Duggee tem um pote de mistura de bolhas e está soprando bolhas fantásticas. É realmente difícil fazer, mas a maioria dos escoteiros acaba pegando o jeito, e o clube rapidamente se enche de bolhas.
 </desc>
-    <length units="minutes">4</length>
+    <length units="minutes">7</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214031000 -0300" stop="20261214031459 -0300" channel="gloobinho">
+  <programme start="20261214034446 -0300" stop="20261214035148 -0300" channel="gloobinho">
     <title lang="pt">Oi, Duggee!</title>
     <sub-title lang="pt">Duggee E O Distintivo Da Costura</sub-title>
     <desc lang="pt">Duggee está costurando , e os escoteiros costurar também. Todos descem para costurar e está muito quieto, até ouvirem um espirro muito alto! É tão alto que tudo começa a tremer. De onde está vindo?
 </desc>
-    <length units="minutes">4</length>
+    <length units="minutes">7</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214031500 -0300" stop="20261214031959 -0300" channel="gloobinho">
+  <programme start="20261214035149 -0300" stop="20261214035850 -0300" channel="gloobinho">
     <title lang="pt">Oi, Duggee!</title>
     <sub-title lang="pt">Duggee E O Distintivo Do Girino</sub-title>
     <desc lang="pt">Duggee faz uma bela piscina de pedra. Os escoteiros avistam os bichos mais estranhas. O que diabos eles são? Eles são sapos bebês - girinos!</desc>
-    <length units="minutes">4</length>
+    <length units="minutes">7</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214033000 -0300" stop="20261214033959 -0300" channel="gloobinho">
+  <programme start="20261214035852 -0300" stop="20261214040946 -0300" channel="gloobinho">
     <title lang="pt">Senninha Na Pista Maluca</title>
     <sub-title lang="pt">Xô Chuva</sub-title>
     <desc lang="pt">O Pistatrix transforma o guarda-chuva de Gabi em uma pista repleta de desafios! A turma precisa enfrentar uma tempestade antes de cruzar a linha de chegada!</desc>
-    <length units="minutes">9</length>
+    <length units="minutes">10</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214034000 -0300" stop="20261214034959 -0300" channel="gloobinho">
+  <programme start="20261214040947 -0300" stop="20261214042043 -0300" channel="gloobinho">
     <title lang="pt">Senninha Na Pista Maluca</title>
     <sub-title lang="pt">Encerado ou Enlameado</sub-title>
     <desc lang="pt">Entre bolhas, sabão e lama, o Pistatrix vira um lava-rápido animado! Senninha e os amigos mostram a Braço Duro que cuidar do carro também é divertido!</desc>
-    <length units="minutes">9</length>
+    <length units="minutes">10</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214035000 -0300" stop="20261214035959 -0300" channel="gloobinho">
+  <programme start="20261214042045 -0300" stop="20261214043141 -0300" channel="gloobinho">
     <title lang="pt">Senninha Na Pista Maluca</title>
     <sub-title lang="pt">O Amuleto Da Sorte</sub-title>
     <desc lang="pt">O Pistatrix leva a turma para o fundo do mar! Em busca do amuleto perdido de Gabi, os amigos enfrentam ondas e criaturas misteriosas e descobrem o poder da amizade!</desc>
-    <length units="minutes">9</length>
+    <length units="minutes">10</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214040000 -0300" stop="20261214040959 -0300" channel="gloobinho">
+  <programme start="20261214043143 -0300" stop="20261214044239 -0300" channel="gloobinho">
     <title lang="pt">Senninha Na Pista Maluca</title>
     <sub-title lang="pt">Fora de Orbita</sub-title>
     <desc lang="pt">Senninha quer ser o mais rápido de todos, mas uma pista espacial em forma de mandala ensina que paciência e trabalho em equipe valem mais que o primeiro lugar.</desc>
-    <length units="minutes">9</length>
+    <length units="minutes">10</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214041000 -0300" stop="20261214041659 -0300" channel="gloobinho">
+  <programme start="20261214044240 -0300" stop="20261214044953 -0300" channel="gloobinho">
     <title lang="pt">Vamos Brincar</title>
     <sub-title lang="pt">De Quem É Esse Passarinho?</sub-title>
     <desc lang="pt">Um passarinho de pelúcia cai no quintal da Mônica e mobiliza a Turma. Mas ao ouvir o choro da criança vizinha, a Turminha tem que decidir se fica com ele ou devolve ao dono.</desc>
-    <length units="minutes">6</length>
+    <length units="minutes">7</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214041700 -0300" stop="20261214042359 -0300" channel="gloobinho">
+  <programme start="20261214044955 -0300" stop="20261214045708 -0300" channel="gloobinho">
     <title lang="pt">Vamos Brincar</title>
     <sub-title lang="pt">Maga Magali E A Menina Invisível</sub-title>
     <desc lang="pt">Numa brincadeira de mágica, Milena desafia Magali a fazê-la sumir e se esconde, convencendo-a de que a mágica deu certo. Mas a Turma descobre e faz uma pegadinha com Milena.</desc>
-    <length units="minutes">6</length>
+    <length units="minutes">7</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214042400 -0300" stop="20261214043059 -0300" channel="gloobinho">
+  <programme start="20261214045709 -0300" stop="20261214050422 -0300" channel="gloobinho">
     <title lang="pt">Vamos Brincar</title>
     <sub-title lang="pt">A Surpresa</sub-title>
     <desc lang="pt">Mônica descobre que é aniversário da Milena e agita a Turma para fazer uma surpresa. Mas a curiosidade de Milena é tanta, que atrapalha os planos dos amigos.</desc>
-    <length units="minutes">6</length>
+    <length units="minutes">7</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214043100 -0300" stop="20261214043759 -0300" channel="gloobinho">
+  <programme start="20261214050423 -0300" stop="20261214051059 -0300" channel="gloobinho">
     <title lang="pt">Vamos Brincar</title>
     <sub-title lang="pt">Etebolinha</sub-title>
     <desc lang="pt">Cebolinha brinca de ser Etebolinha, um visitante de outro planeta, e a Turma adora. Quando ele cansa de interpretar o personagem, no entanto, a Turma força a barra para continuar.</desc>
-    <length units="minutes">6</length>
-    <rating system="Brazil">
-      <value>[L]</value>
-    </rating>
-  </programme>
-  <programme start="20261214045000 -0300" stop="20261214045659 -0300" channel="gloobinho">
-    <title lang="pt">Vovó Tatá</title>
-    <sub-title lang="pt">Compartilhar é Conviver</sub-title>
-    <desc lang="pt">Juca e Keka tem dificuldades em dividir e aprendem no Brinca-Mundo que um pouco
-para cada um é melhor que ter tudo e deixar os amigos sem nada, para orgulho da
-Vovó Tatá e dos pais.</desc>
-    <length units="minutes">6</length>
-    <rating system="Brazil">
-      <value>[L]</value>
-    </rating>
-  </programme>
-  <programme start="20261214045700 -0300" stop="20261214050359 -0300" channel="gloobinho">
-    <title lang="pt">Vovó Tatá</title>
-    <sub-title lang="pt">A Casa Ideal</sub-title>
-    <desc lang="pt">Pedro e Jane deixam as crianças com Vovó Tatá durante a reforma da casa. No
-Brinca-Mundo, a turma explora diferentes casas e decidem que não há lugar melhor
-do que a Casa da Vovó Tatá.</desc>
-    <length units="minutes">6</length>
-    <rating system="Brazil">
-      <value>[L]</value>
-    </rating>
-  </programme>
-  <programme start="20261214050400 -0300" stop="20261214051059 -0300" channel="gloobinho">
-    <title lang="pt">Vovó Tatá</title>
-    <sub-title lang="pt">A Grande História</sub-title>
-    <desc lang="pt">Em busca de um livro infantil perfeito, Box leva Pedro e Jane para no Brinca-Mundo!
-As aventuras da dupla viram o livro perfeito, mas eles terão esquecer a aventura vivida
-para tê-lo.</desc>
     <length units="minutes">6</length>
     <rating system="Brazil">
       <value>[L]</value>
@@ -72134,7 +72200,7 @@ os escoteiros vão conseguir ajudá-los na preparação?</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261213215739 -0300" stop="20261213222841 -0300" channel="gnt">
+  <programme start="20261213215738 -0300" stop="20261213222840 -0300" channel="gnt">
     <title lang="pt">Eliana</title>
     <sub-title lang="pt">Xuxa e Família</sub-title>
     <desc lang="pt">Eliana viajou para a casa de Xuxa Meneghel, em Angra dos Reis, no Rio de Janeiro. Ela fez uma surpresa com uma emocionante carta da Sasha. Junno Andrade também participou.</desc>
@@ -72190,16 +72256,16 @@ os escoteiros vão conseguir ajudá-los na preparação?</desc>
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214013250 -0300" stop="20261214022159 -0300" channel="gnt">
+  <programme start="20261214013250 -0300" stop="20261214022307 -0300" channel="gnt">
     <title lang="pt">Chef De Alto Nível</title>
     <desc lang="pt">Fase Individual. O desafio é cozinhar para muita gente. Ana Maria, mentores e cozinheiros comem juntos. Quem se der mal, encara a prova de eliminação. Uma pessoa deixa a disputa.</desc>
-    <length units="minutes">49</length>
+    <length units="minutes">50</length>
     <episode-num system="xmltv_ns">.14.</episode-num>
     <rating system="Brazil">
       <value>[10]</value>
     </rating>
   </programme>
-  <programme start="20261214022200 -0300" stop="20261214031159 -0300" channel="gnt">
+  <programme start="20261214022311 -0300" stop="20261214031241 -0300" channel="gnt">
     <title lang="pt">Chef De Alto Nível</title>
     <desc lang="pt">Fase Individual. Os cozinheiros devem fazer pratos inspirados nos biomas do Brasil: Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal. Um participante é eliminado.</desc>
     <length units="minutes">49</length>
@@ -72208,17 +72274,17 @@ os escoteiros vão conseguir ajudá-los na preparação?</desc>
       <value>[10]</value>
     </rating>
   </programme>
-  <programme start="20261214031200 -0300" stop="20261214040759 -0300" channel="gnt">
+  <programme start="20261214031243 -0300" stop="20261214040843 -0300" channel="gnt">
     <title lang="pt">Que Seja Doce</title>
     <sub-title lang="pt">Bolos Fora do Eixo</sub-title>
     <desc lang="pt">Os confeiteiros trazem muita regionalidade para um dos doces mais queridos do povo brasileiro: o bolo!</desc>
-    <length units="minutes">55</length>
+    <length units="minutes">56</length>
     <episode-num system="xmltv_ns">11..</episode-num>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214040800 -0300" stop="20261214045359 -0300" channel="gnt">
+  <programme start="20261214040847 -0300" stop="20261214045359 -0300" channel="gnt">
     <title lang="pt">Dog House Brasil</title>
     <sub-title lang="pt">Patinhas Na Estrada</sub-title>
     <desc lang="pt">Mariana e Victor procuram um cão para fazer companhia ao pet Linguiça. Fernanda busca uma cadela calma para ajudar seu cão ansioso. E Luiza e Bruno querem uma parceira de viagem.</desc>
@@ -75722,7 +75788,7 @@ a aposentadoria para desmascarar um infiltrado soviético no MI6.</desc>
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261213230953 -0300" stop="20261214012729 -0300" channel="megapix">
+  <programme start="20261213230952 -0300" stop="20261214012728 -0300" channel="megapix">
     <title lang="pt">Especial Experimentos Do Mal</title>
     <sub-title lang="pt">O Homem Invisivel (2020)</sub-title>
     <desc lang="pt">Após o ex abusivo morrer e deixar sua fortuna, Cecilia suspeita de farsa; eventos letais surgem e ela tenta provar que alguém invisível a persegue.</desc>
@@ -75731,7 +75797,7 @@ a aposentadoria para desmascarar um infiltrado soviético no MI6.</desc>
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261213230953 -0300" stop="20261214012729 -0300" channel="megapix">
+  <programme start="20261213230952 -0300" stop="20261214012728 -0300" channel="megapix">
     <title lang="pt">Especial Experimentos Do Mal</title>
     <sub-title lang="pt">O Homem Invisivel (2020)</sub-title>
     <desc lang="pt">Após o ex abusivo morrer e deixar sua fortuna, Cecilia suspeita de farsa; eventos letais surgem e ela tenta provar que alguém invisível a persegue.</desc>
@@ -75740,7 +75806,7 @@ a aposentadoria para desmascarar um infiltrado soviético no MI6.</desc>
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261214012736 -0300" stop="20261214030959 -0300" channel="megapix">
+  <programme start="20261214012736 -0300" stop="20261214031015 -0300" channel="megapix">
     <title lang="pt">O Coletivo</title>
     <desc lang="pt">Recrutado por uma agência secreta de assassinos, Sam desobedece às ordens em sua primeira missão. Junto a seus colegas, luta para destruir uma rede de tráfico humano apoiada por bilionários.
 </desc>
@@ -75749,18 +75815,18 @@ a aposentadoria para desmascarar um infiltrado soviético no MI6.</desc>
       <value>[14]</value>
     </rating>
   </programme>
-  <programme start="20261214031000 -0300" stop="20261214050959 -0300" channel="megapix">
+  <programme start="20261214031020 -0300" stop="20261214051143 -0300" channel="megapix">
     <title lang="pt">Querido John</title>
     <desc lang="pt">John conhece Savanah durante o verão e os dois logo iniciam um romance. Após sete anos mantendo contato por meio de cartas, o destino os leva a caminhos inesperados.</desc>
-    <length units="minutes">119</length>
+    <length units="minutes">121</length>
     <rating system="Brazil">
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214051000 -0300" stop="20261214072959 -0300" channel="megapix">
+  <programme start="20261214051149 -0300" stop="20261214072959 -0300" channel="megapix">
     <title lang="pt">Bridget Jones: Louca pelo Garoto</title>
     <desc lang="pt">Viúva e mãe de dois filhos, Bridget Jones tenta recomeçar a vida e redescobrir o amor, enquanto lida com perdas, maternidade e novas paixões inesperadas.</desc>
-    <length units="minutes">139</length>
+    <length units="minutes">138</length>
     <rating system="Brazil">
       <value>[14]</value>
     </rating>
@@ -76712,29 +76778,29 @@ conhecer os Templos de Abu Simbel e de Kom Ombo; a Vila Núbia e o mágico Templ
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214013714 -0300" stop="20261214015637 -0300" channel="modo-viagem">
+  <programme start="20261214013713 -0300" stop="20261214020121 -0300" channel="modo-viagem">
     <title lang="pt">A Vida É Uma Passagem</title>
     <sub-title lang="pt">Egito – Sharm el Sheikh</sub-title>
     <desc lang="pt">
 No sexto episódio do Egito, Anne Bueno visita a agitada cidade de Sharm el Sheikh, onde te leva para conhecer
 a Mesquita Al Sahaba, o Farsha Café e o Soho.</desc>
-    <length units="minutes">19</length>
+    <length units="minutes">24</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214020200 -0300" stop="20261214023459 -0300" channel="modo-viagem">
+  <programme start="20261214020124 -0300" stop="20261214023512 -0300" channel="modo-viagem">
     <title lang="pt">Ruas Mundo Afora</title>
     <sub-title lang="pt">Austrália - Cairns</sub-title>
     <desc lang="pt">No segundo episódio de Cairns, Rodrigo Ruas sobe a bordo do teleférico Skyrail, 
 conhece de perto os coalas e embarca no antigo trem turístico da Kuranda Railway 
 Station.</desc>
-    <length units="minutes">32</length>
+    <length units="minutes">33</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214023500 -0300" stop="20261214030359 -0300" channel="modo-viagem">
+  <programme start="20261214023516 -0300" stop="20261214030352 -0300" channel="modo-viagem">
     <title lang="pt">Ruas Mundo Afora</title>
     <sub-title lang="pt">Austrália - Byron Bay</sub-title>
     <desc lang="pt">No episódio de Byron Bay, Rodrigo Ruas visita o Crystal Castle and Shambhala Gardens, 
@@ -76744,27 +76810,27 @@ faz uma pausa para o almoço e conhece o farol de Cape Byron Lighthouse.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214030400 -0300" stop="20261214033059 -0300" channel="modo-viagem">
+  <programme start="20261214030354 -0300" stop="20261214033127 -0300" channel="modo-viagem">
     <title lang="pt">Ruas Mundo Afora</title>
     <sub-title lang="pt">Austrália - Surfers Paradise</sub-title>
     <desc lang="pt">No episódio de Surfers Paradise, Rodrigo Ruas aproveita a praia, faz um passeio especial 
 a bordo do Seaworld Cruises e toma café da manhã com vista no Skypoint.</desc>
-    <length units="minutes">26</length>
-    <rating system="Brazil">
-      <value>[L]</value>
-    </rating>
-  </programme>
-  <programme start="20261214033100 -0300" stop="20261214035859 -0300" channel="modo-viagem">
-    <title lang="pt">Ruas Mundo Afora</title>
-    <sub-title lang="pt">Itália - Dolomitas</sub-title>
-    <desc lang="pt">Rodrigo Ruas curte um dia de esqui nas Dolomitas, dá dicas gastronômicas da região e se 
-hospeda em um dos hotéis mais espetaculares da região.</desc>
     <length units="minutes">27</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214035900 -0300" stop="20261214042759 -0300" channel="modo-viagem">
+  <programme start="20261214033130 -0300" stop="20261214035930 -0300" channel="modo-viagem">
+    <title lang="pt">Ruas Mundo Afora</title>
+    <sub-title lang="pt">Itália - Dolomitas</sub-title>
+    <desc lang="pt">Rodrigo Ruas curte um dia de esqui nas Dolomitas, dá dicas gastronômicas da região e se 
+hospeda em um dos hotéis mais espetaculares da região.</desc>
+    <length units="minutes">28</length>
+    <rating system="Brazil">
+      <value>[L]</value>
+    </rating>
+  </programme>
+  <programme start="20261214035932 -0300" stop="20261214042800 -0300" channel="modo-viagem">
     <title lang="pt">Ruas Mundo Afora</title>
     <sub-title lang="pt">Itália - Verona</sub-title>
     <desc lang="pt">No segundo episódio da Itália, Rodrigo Ruas faz um city tour por Verona, passando pela 
@@ -76774,16 +76840,16 @@ Casa de Julieta e outros pontos icônicos da cidade.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214042800 -0300" stop="20261214045459 -0300" channel="modo-viagem">
+  <programme start="20261214042803 -0300" stop="20261214045520 -0300" channel="modo-viagem">
     <title lang="pt">Ruas Mundo Afora</title>
     <sub-title lang="pt">Tailândia - Parte 5</sub-title>
     <desc lang="pt">Ruas continua em Phuket e explora a região de Naka Island, fazendo uma parada em uma vila flutuante e ainda curtindo um delicioso passeio de caiaque em Rong Island.</desc>
-    <length units="minutes">26</length>
+    <length units="minutes">27</length>
     <rating system="Brazil">
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214045500 -0300" stop="20261214052259 -0300" channel="modo-viagem">
+  <programme start="20261214045521 -0300" stop="20261214052259 -0300" channel="modo-viagem">
     <title lang="pt">Ruas Mundo Afora</title>
     <sub-title lang="pt">Campos do Jordão</sub-title>
     <desc lang="pt">No episódio de Campos do Jordão, Rodrigo Ruas faz um delicioso tour gastronômico e te mostra as melhores hospedagens da cidade.</desc>
@@ -78933,7 +78999,7 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261213200528 -0300" stop="20261213203822 -0300" channel="multishow">
+  <programme start="20261213200528 -0300" stop="20261213203821 -0300" channel="multishow">
     <title lang="pt">Sessão Nostalgia - A Grande Família</title>
     <sub-title lang="pt">Amigo É Pra Essas Coisas</sub-title>
     <desc lang="pt">Lineu leva Gilmar para dormir em casa e Nenê briga com o marido. Lineu se surpreende ao saber que o amigo é homossexual, mas depois defende-o para a família.</desc>
@@ -78979,45 +79045,45 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261213232211 -0300" stop="20261214005959 -0300" channel="multishow">
+  <programme start="20261213232211 -0300" stop="20261214011759 -0300" channel="multishow">
     <title lang="pt">Prêmio Multishow 2026</title>
     <desc lang="pt">Prêmio Multishow 2026</desc>
-    <length units="minutes">97</length>
+    <length units="minutes">115</length>
     <rating system="Brazil">
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261213232211 -0300" stop="20261214005959 -0300" channel="multishow">
+  <programme start="20261213232211 -0300" stop="20261214011759 -0300" channel="multishow">
     <title lang="pt">Prêmio Multishow 2026</title>
     <desc lang="pt">Prêmio Multishow 2026</desc>
-    <length units="minutes">97</length>
+    <length units="minutes">115</length>
     <rating system="Brazil">
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214010000 -0300" stop="20261214015859 -0300" channel="multishow">
+  <programme start="20261214011802 -0300" stop="20261214021704 -0300" channel="multishow">
     <title lang="pt">O Verão Que Mudou A Minha Vida</title>
     <sub-title lang="pt">O Último Oba-Oba</sub-title>
     <desc lang="pt">Um triângulo amoroso entre uma garota e dois irmãos. Uma história sobre o primeiro amor, o primeiro desgosto e a magia daquele verão perfeito.</desc>
-    <length units="minutes">58</length>
+    <length units="minutes">59</length>
     <rating system="Brazil">
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261214015900 -0300" stop="20261214030159 -0300" channel="multishow">
+  <programme start="20261214021708 -0300" stop="20261214032008 -0300" channel="multishow">
     <title lang="pt">O Verão Que Mudou A Minha Vida</title>
     <sub-title lang="pt">O Último Beijo</sub-title>
     <desc lang="pt">Um triângulo amoroso entre uma garota e dois irmãos. Uma história sobre o primeiro amor, o primeiro desgosto e a magia daquele verão perfeito.</desc>
-    <length units="minutes">62</length>
+    <length units="minutes">63</length>
     <rating system="Brazil">
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261214030200 -0300" stop="20261214040659 -0300" channel="multishow">
+  <programme start="20261214032011 -0300" stop="20261214040659 -0300" channel="multishow">
     <title lang="pt">O Verão Que Mudou A Minha Vida</title>
     <sub-title lang="pt">A Última Chamada</sub-title>
     <desc lang="pt">Um triângulo amoroso entre uma garota e dois irmãos. Uma história sobre o primeiro amor, o primeiro desgosto e a magia daquele verão perfeito.</desc>
-    <length units="minutes">64</length>
+    <length units="minutes">46</length>
     <rating system="Brazil">
       <value>[16]</value>
     </rating>
@@ -81396,7 +81462,7 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">30</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261213210211 -0300" stop="20261213213133 -0300" channel="premiere">
+  <programme start="20261213210211 -0300" stop="20261213213132 -0300" channel="premiere">
     <title lang="pt">Campeonato Brasileiro de Futebol: Bragantino x Cruzeiro</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
     <length units="minutes">29</length>
@@ -81419,7 +81485,7 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261213225818 -0300" stop="20261213232732 -0300" channel="premiere">
+  <programme start="20261213225818 -0300" stop="20261213232731 -0300" channel="premiere">
     <title lang="pt">Campeonato Brasileiro de Futebol: Botafogo x Chapecoense</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
     <length units="minutes">29</length>
@@ -81485,10 +81551,10 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214015550 -0300" stop="20261214015959 -0300" channel="premiere">
+  <programme start="20261214015550 -0300" stop="20261214022452 -0300" channel="premiere">
     <title lang="pt">Campeonato Brasileiro de Futebol: Coritiba x Vitória</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
-    <length units="minutes">4</length>
+    <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261214020000 -0300" stop="20261214022959 -0300" channel="premiere">
@@ -81497,16 +81563,11 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214020000 -0300" stop="20261214022959 -0300" channel="premiere">
-    <title lang="pt">Campeonato Brasileiro de Futebol: Remo x Bragantino</title>
-    <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
-    <length units="minutes">29</length>
-    <category lang="en">sports (general)</category>
-  </programme>
-  <programme start="20261214023000 -0300" stop="20261214025959 -0300" channel="premiere">
-    <title lang="pt">Campeonato Brasileiro de Futebol: Coritiba x Vitória</title>
-    <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
-    <length units="minutes">29</length>
+  <programme start="20261214022454 -0300" stop="20261214032147 -0300" channel="premiere">
+    <title lang="pt">Giro da Rodada: Brasileirão 2026</title>
+    <sub-title lang="pt">31ª Rodada</sub-title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <length units="minutes">56</length>
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261214023000 -0300" stop="20261214025959 -0300" channel="premiere">
@@ -81522,11 +81583,16 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">59</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214030000 -0300" stop="20261214035959 -0300" channel="premiere">
-    <title lang="pt">Giro da Rodada: Brasileirão 2026</title>
-    <sub-title lang="pt">31ª Rodada</sub-title>
-    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
-    <length units="minutes">59</length>
+  <programme start="20261214032153 -0300" stop="20261214035133 -0300" channel="premiere">
+    <title lang="pt">Campeonato Brasileiro de Futebol: Internacional x Botafogo</title>
+    <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
+    <length units="minutes">29</length>
+    <category lang="en">sports (general)</category>
+  </programme>
+  <programme start="20261214035135 -0300" stop="20261214042104 -0300" channel="premiere">
+    <title lang="pt">Campeonato Brasileiro de Futebol: Vitória x Athletico-PR</title>
+    <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
+    <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261214040000 -0300" stop="20261214042959 -0300" channel="premiere">
@@ -81535,8 +81601,8 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214040000 -0300" stop="20261214042959 -0300" channel="premiere">
-    <title lang="pt">Campeonato Brasileiro de Futebol: Internacional x Botafogo</title>
+  <programme start="20261214042106 -0300" stop="20261214045059 -0300" channel="premiere">
+    <title lang="pt">Campeonato Brasileiro de Futebol: Palmeiras x Bragantino</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
@@ -81547,10 +81613,10 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214043000 -0300" stop="20261214045959 -0300" channel="premiere">
-    <title lang="pt">Campeonato Brasileiro de Futebol: Vitória x Athletico-PR</title>
+  <programme start="20261214045101 -0300" stop="20261214052122 -0300" channel="premiere">
+    <title lang="pt">Campeonato Brasileiro de Futebol: Vasco x Corinthians</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">30</length>
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261214050000 -0300" stop="20261214052959 -0300" channel="premiere">
@@ -81559,10 +81625,10 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214050000 -0300" stop="20261214052959 -0300" channel="premiere">
-    <title lang="pt">Campeonato Brasileiro de Futebol: Palmeiras x Bragantino</title>
+  <programme start="20261214052124 -0300" stop="20261214055007 -0300" channel="premiere">
+    <title lang="pt">Campeonato Brasileiro de Futebol: Santos x Bahia</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">28</length>
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261214053000 -0300" stop="20261214055959 -0300" channel="premiere">
@@ -81571,8 +81637,8 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214053000 -0300" stop="20261214055959 -0300" channel="premiere">
-    <title lang="pt">Campeonato Brasileiro de Futebol: Vasco x Corinthians</title>
+  <programme start="20261214055009 -0300" stop="20261214061951 -0300" channel="premiere">
+    <title lang="pt">Campeonato Brasileiro de Futebol: Coritiba x Grêmio</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
@@ -81583,8 +81649,8 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214060000 -0300" stop="20261214062959 -0300" channel="premiere">
-    <title lang="pt">Campeonato Brasileiro de Futebol: Santos x Bahia</title>
+  <programme start="20261214061954 -0300" stop="20261214064903 -0300" channel="premiere">
+    <title lang="pt">Campeonato Brasileiro de Futebol: Flamengo x Atlético-MG</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
@@ -81595,10 +81661,16 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214063000 -0300" stop="20261214065959 -0300" channel="premiere">
-    <title lang="pt">Campeonato Brasileiro de Futebol: Coritiba x Grêmio</title>
+  <programme start="20261214064904 -0300" stop="20261214071950 -0300" channel="premiere">
+    <title lang="pt">Campeonato Brasileiro de Futebol: Vasco x Corinthians</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">30</length>
+    <category lang="en">sports (general)</category>
+  </programme>
+  <programme start="20261214064904 -0300" stop="20261214071950 -0300" channel="premiere">
+    <title lang="pt">Campeonato Brasileiro de Futebol: Vasco x Corinthians</title>
+    <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
+    <length units="minutes">30</length>
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261214070000 -0300" stop="20261214072959 -0300" channel="premiere">
@@ -81607,11 +81679,27 @@ se hospedar, como se transportar e qual a melhor época do ano para conhecer est
     <length units="minutes">29</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214070000 -0300" stop="20261214072959 -0300" channel="premiere">
-    <title lang="pt">Campeonato Brasileiro de Futebol: Flamengo x Atlético-MG</title>
-    <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
-    <length units="minutes">29</length>
-    <category lang="en">sports (general)</category>
+  <programme start="20261214071953 -0300" stop="20261214072959 -0300" channel="premiere">
+    <title lang="pt">Retrô - Brasileirão: Santos x Palmeiras</title>
+    <sub-title lang="pt">22ª Rodada, realizado em 03/09/2006</sub-title>
+    <desc lang="pt">Reveja partidas históricas do seu esporte favorito!
+
+</desc>
+    <length units="minutes">10</length>
+    <category lang="en">football/soccer</category>
+    <date>20060903</date>
+    <previously-shown/>
+  </programme>
+  <programme start="20261214071953 -0300" stop="20261214072959 -0300" channel="premiere">
+    <title lang="pt">Retrô - Brasileirão: Santos x Palmeiras</title>
+    <sub-title lang="pt">22ª Rodada, realizado em 03/09/2006</sub-title>
+    <desc lang="pt">Reveja partidas históricas do seu esporte favorito!
+
+</desc>
+    <length units="minutes">10</length>
+    <category lang="en">football/soccer</category>
+    <date>20060903</date>
+    <previously-shown/>
   </programme>
   <programme start="20261214073000 -0300" stop="20261214075959 -0300" channel="premiere">
     <title lang="pt">Campeonato Brasileiro de Futebol: Vasco x Corinthians</title>
@@ -85099,116 +85187,109 @@ EM 2022, O "SE VIRA AÍ" VOLTA COM CENÁRIO REPAGINADO E NOVOS QUADROS, EM 10 EP
     <length units="minutes">52</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213191720 -0300" stop="20261213202214 -0300" channel="sportv">
+  <programme start="20261213191720 -0300" stop="20261213211235 -0300" channel="sportv">
     <title lang="pt">Liga Nacional de Futevôlei - ao vivo</title>
     <sub-title lang="pt">Semifinal</sub-title>
     <desc lang="pt">Acompanhe as emoções da Liga Nacional de Futevôlei, um torneio que conta com os maiores clubes esportivos brasileiro.</desc>
-    <length units="minutes">64</length>
+    <length units="minutes">115</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213202217 -0300" stop="20261213211815 -0300" channel="sportv">
+  <programme start="20261213211238 -0300" stop="20261213212040 -0300" channel="sportv">
     <title lang="pt">Troca de Passes - ao vivo</title>
     <desc lang="pt">Felipe Diniz, Carlos Eduardo Mansur e Alex Meschini troca passes com os narradores e comentaristas que acabaram de transmitir os principais jogos da rodada. Veja os melhores momentos, tire as dúvidas daquele lance polêmico  acompanhe a repercussão com jogadores e treinadores no calor do jogo. Aqui ninguém fica em cima do muro. 
 </desc>
-    <length units="minutes">55</length>
+    <length units="minutes">8</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213211818 -0300" stop="20261213221735 -0300" channel="sportv">
+  <programme start="20261213212043 -0300" stop="20261213224126 -0300" channel="sportv">
     <title lang="pt">Liga Nacional de Futevôlei: Disputa De 3º Lugar - ao vivo</title>
     <desc lang="pt">Acompanhe as emoções da Liga Nacional de Futevôlei, um torneio que conta com os maiores clubes esportivos brasileiro.</desc>
-    <length units="minutes">59</length>
+    <length units="minutes">80</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213221747 -0300" stop="20261213231840 -0300" channel="sportv">
+  <programme start="20261213224128 -0300" stop="20261213234437 -0300" channel="sportv">
     <title lang="pt">Liga Nacional de Futevôlei - ao vivo</title>
     <sub-title lang="pt">Final</sub-title>
     <desc lang="pt">Acompanhe as emoções da Liga Nacional de Futevôlei, um torneio que conta com os maiores clubes esportivos brasileiro.</desc>
-    <length units="minutes">60</length>
+    <length units="minutes">63</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213230235 -0300" stop="20261214000314 -0300" channel="sportv">
+  <programme start="20261213234439 -0300" stop="20261214004518 -0300" channel="sportv">
     <title lang="pt">Paulistão F: Palmeiras x São Paulo</title>
     <sub-title lang="pt">Semifinal - Jogo de Volta</sub-title>
     <desc lang="pt">Acompanhe uma das principais competições do futebol feminino, o Campeonato Paulista, aqui no sportv!</desc>
     <length units="minutes">60</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261213231843 -0300" stop="20261214001922 -0300" channel="sportv">
+  <programme start="20261213234439 -0300" stop="20261214004518 -0300" channel="sportv">
     <title lang="pt">Paulistão F: Palmeiras x São Paulo</title>
     <sub-title lang="pt">Semifinal - Jogo de Volta</sub-title>
     <desc lang="pt">Acompanhe uma das principais competições do futebol feminino, o Campeonato Paulista, aqui no sportv!</desc>
     <length units="minutes">60</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214000317 -0300" stop="20261214010259 -0300" channel="sportv">
+  <programme start="20261214004520 -0300" stop="20261214014502 -0300" channel="sportv">
     <title lang="pt">Paulistão F: Ferroviária x Bragantino</title>
     <sub-title lang="pt">Semifinal - Jogo de Volta</sub-title>
     <desc lang="pt">Acompanhe uma das principais competições do futebol feminino, o Campeonato Paulista, aqui no sportv!</desc>
     <length units="minutes">59</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214010310 -0300" stop="20261214013254 -0300" channel="sportv">
+  <programme start="20261214014506 -0300" stop="20261214021450 -0300" channel="sportv">
     <title lang="pt">VT - Brasileirão: Santos x Botafogo</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
     <length units="minutes">29</length>
     <category lang="en">football/soccer</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214013255 -0300" stop="20261214020351 -0300" channel="sportv">
+  <programme start="20261214021452 -0300" stop="20261214024548 -0300" channel="sportv">
     <title lang="pt">VT - Brasileirão: Cruzeiro x Internacional</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
     <length units="minutes">30</length>
     <category lang="en">football/soccer</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214020354 -0300" stop="20261214023327 -0300" channel="sportv">
+  <programme start="20261214024551 -0300" stop="20261214031524 -0300" channel="sportv">
     <title lang="pt">VT - Brasileirão: Bragantino x Fluminense</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
     <length units="minutes">29</length>
     <category lang="en">football/soccer</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214023333 -0300" stop="20261214030332 -0300" channel="sportv">
+  <programme start="20261214031526 -0300" stop="20261214034525 -0300" channel="sportv">
     <title lang="pt">VT - Brasileirão: Flamengo x Chapecoense</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
     <length units="minutes">29</length>
     <category lang="en">football/soccer</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214030334 -0300" stop="20261214033358 -0300" channel="sportv">
+  <programme start="20261214034526 -0300" stop="20261214041550 -0300" channel="sportv">
     <title lang="pt">VT - Brasileirão: Palmeiras x Coritiba</title>
     <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
     <length units="minutes">30</length>
     <category lang="en">football/soccer</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214033402 -0300" stop="20261214042959 -0300" channel="sportv">
+  <programme start="20261214041554 -0300" stop="20261214051824 -0300" channel="sportv">
     <title lang="pt">VT - Copa do Brasil: Grêmio x Palmeiras</title>
     <desc lang="pt">Clubes de todo o país se enfrentam em duelos de mata-mata cheios de emoção.Tá na Copa do Brasil, ta no sportv</desc>
-    <length units="minutes">55</length>
+    <length units="minutes">62</length>
     <category lang="en">football/soccer</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214043000 -0300" stop="20261214052959 -0300" channel="sportv">
+  <programme start="20261214051827 -0300" stop="20261214064410 -0300" channel="sportv">
     <title lang="pt">Copa Intercontinental Da FIFA 2026™️: Palmeiras x Mamelodi Sundowns Fc (Afr)</title>
     <sub-title lang="pt">Semifinal</sub-title>
     <desc lang="pt">Assista ao Campeonato Intercontinental de Clubes da FIFA no sportv! Os gigantes do futebol mundial em busca do título!
 </desc>
-    <length units="minutes">59</length>
+    <length units="minutes">85</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214053000 -0300" stop="20261214062959 -0300" channel="sportv">
+  <programme start="20261214064413 -0300" stop="20261214072959 -0300" channel="sportv">
     <title lang="pt">Paulistão F: Palmeiras x São Paulo</title>
     <sub-title lang="pt">Semifinal - Jogo de Volta</sub-title>
     <desc lang="pt">Acompanhe uma das principais competições do futebol feminino, o Campeonato Paulista, aqui no sportv!</desc>
-    <length units="minutes">59</length>
-    <category lang="en">sports (general)</category>
-  </programme>
-  <programme start="20261214063000 -0300" stop="20261214072959 -0300" channel="sportv">
-    <title lang="pt">Paulistão F: Ferroviária x Bragantino</title>
-    <sub-title lang="pt">Semifinal - Jogo de Volta</sub-title>
-    <desc lang="pt">Acompanhe uma das principais competições do futebol feminino, o Campeonato Paulista, aqui no sportv!</desc>
-    <length units="minutes">59</length>
+    <length units="minutes">45</length>
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261214073000 -0300" stop="20261214082959 -0300" channel="sportv">
@@ -85940,39 +86021,39 @@ Mais do que um filme sobre futebol, o resultado dessa aventura é um intercâmbi
     <category lang="en">sports (general)</category>
     <episode-num system="xmltv_ns">.5.</episode-num>
   </programme>
-  <programme start="20261213195005 -0300" stop="20261213220530 -0300" channel="sportv-2">
+  <programme start="20261213195005 -0300" stop="20261213215447 -0300" channel="sportv-2">
     <title lang="pt">Mundial de Clubes de Vôlei Feminino - ao vivo</title>
     <sub-title lang="pt">Final</sub-title>
     <desc lang="pt">Os maiores clubes do planeta entram em quadra em busca da glória máxima do vôlei feminino. É o Mundial de Clubes Feminino de Vôlei!
 </desc>
-    <length units="minutes">135</length>
+    <length units="minutes">124</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213220534 -0300" stop="20261214012506 -0300" channel="sportv-2">
+  <programme start="20261213215451 -0300" stop="20261214011815 -0300" channel="sportv-2">
     <title lang="pt">NFL: Buffalo Bills x Green Bay Packers - ao vivo</title>
     <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. É a NFL no sportv.
 </desc>
-    <length units="minutes">199</length>
+    <length units="minutes">203</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213220534 -0300" stop="20261214012506 -0300" channel="sportv-2">
+  <programme start="20261213215451 -0300" stop="20261214011330 -0300" channel="sportv-2">
     <title lang="pt">NFL: Buffalo Bills x Green Bay Packers - ao vivo</title>
     <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. É a NFL no sportv.
 </desc>
-    <length units="minutes">199</length>
+    <length units="minutes">198</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261214012510 -0300" stop="20261214040430 -0300" channel="sportv-2">
+  <programme start="20261214011725 -0300" stop="20261214035855 -0300" channel="sportv-2">
     <title lang="pt">NFL: Minnesota Vikings x New England Patriots</title>
     <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. É a NFL no sportv.
 </desc>
-    <length units="minutes">159</length>
+    <length units="minutes">161</length>
     <category lang="en">sports (general)</category>
   </programme>
-  <programme start="20261214043000 -0300" stop="20261214072959 -0300" channel="sportv-2">
+  <programme start="20261214035859 -0300" stop="20261214062043 -0300" channel="sportv-2">
     <title lang="pt">NFL: New York Giants x Seattle Seahawks</title>
     <desc lang="pt">A NFL está de volta! E chegou a hora de viver cada jogada, vibrar com os touchdowns e acompanhar o talento das grandes estrelas. Viva a NFL!</desc>
-    <length units="minutes">179</length>
+    <length units="minutes">141</length>
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261214073000 -0300" stop="20261214080459 -0300" channel="sportv-2">
@@ -86440,39 +86521,44 @@ Mais do que um filme sobre futebol, o resultado dessa aventura é um intercâmbi
     <length units="minutes">4</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213195913 -0300" stop="20261213201428 -0300" channel="sportv-3">
+  <programme start="20261213195913 -0300" stop="20261213201358 -0300" channel="sportv-3">
     <title lang="pt">NFL: New York Giants x Seattle Seahawks - ao vivo</title>
-    <length units="minutes">15</length>
+    <length units="minutes">14</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213202822 -0300" stop="20261213203851 -0300" channel="sportv-3">
+  <programme start="20261213201359 -0300" stop="20261213204025 -0300" channel="sportv-3">
+    <title lang="pt">NFL: New York Giants x Seattle Seahawks - ao vivo</title>
+    <length units="minutes">26</length>
+    <category lang="en">live broadcast</category>
+  </programme>
+  <programme start="20261213204027 -0300" stop="20261213204448 -0300" channel="sportv-3">
+    <title lang="pt">NFL: New York Giants x Seattle Seahawks - ao vivo</title>
+    <length units="minutes">4</length>
+    <category lang="en">live broadcast</category>
+  </programme>
+  <programme start="20261213204449 -0300" stop="20261213205545 -0300" channel="sportv-3">
     <title lang="pt">NFL: New York Giants x Seattle Seahawks - ao vivo</title>
     <length units="minutes">10</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213203852 -0300" stop="20261213204906 -0300" channel="sportv-3">
+  <programme start="20261213205547 -0300" stop="20261213212534 -0300" channel="sportv-3">
+    <title lang="pt">NFL: New York Giants x Seattle Seahawks - ao vivo</title>
+    <length units="minutes">29</length>
+    <category lang="en">live broadcast</category>
+  </programme>
+  <programme start="20261213212535 -0300" stop="20261213213618 -0300" channel="sportv-3">
     <title lang="pt">NFL: New York Giants x Seattle Seahawks - ao vivo</title>
     <length units="minutes">10</length>
     <category lang="en">live broadcast</category>
   </programme>
-  <programme start="20261213204907 -0300" stop="20261213205936 -0300" channel="sportv-3">
-    <title lang="pt">NFL: New York Giants x Seattle Seahawks - ao vivo</title>
-    <length units="minutes">10</length>
-    <category lang="en">live broadcast</category>
-  </programme>
-  <programme start="20261213205937 -0300" stop="20261213211231 -0300" channel="sportv-3">
-    <title lang="pt">NFL: New York Giants x Seattle Seahawks - ao vivo</title>
-    <length units="minutes">12</length>
-    <category lang="en">live broadcast</category>
-  </programme>
-  <programme start="20261213211233 -0300" stop="20261213230121 -0300" channel="sportv-3">
+  <programme start="20261213213620 -0300" stop="20261213232510 -0300" channel="sportv-3">
     <title lang="pt">VT - WSL: Melhores Momentos - Etapa De Portugal - Peniche, Portugal - Ep.1</title>
     <desc lang="pt">As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!</desc>
     <length units="minutes">108</length>
     <category lang="en">water sports</category>
     <previously-shown/>
   </programme>
-  <programme start="20261213230124 -0300" stop="20261213231350 -0300" channel="sportv-3">
+  <programme start="20261213232511 -0300" stop="20261213233737 -0300" channel="sportv-3">
     <title lang="pt">Sessão sportv: Ítalo Ferreira – Surfe</title>
     <desc lang="pt">As futuras estrelas mirins do esporte, virtuosos e dedicados fenômenos espalhados pelo Brasil, serão colocados lado a lado daqueles que são seus maiores ídolos.</desc>
     <length units="minutes">12</length>
@@ -86481,41 +86567,48 @@ Mais do que um filme sobre futebol, o resultado dessa aventura é um intercâmbi
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261213231402 -0300" stop="20261214020801 -0300" channel="sportv-3">
+  <programme start="20261213233740 -0300" stop="20261214023054 -0300" channel="sportv-3">
     <title lang="pt">VT - One Fight Night: 46</title>
     <desc lang="pt">O One Fight Night traz grandes combates e alguns dos principais nomes do MMA mundial em mais uma noite eletrizante de lutas .</desc>
     <length units="minutes">173</length>
     <category lang="en">sports (general)</category>
     <previously-shown/>
   </programme>
-  <programme start="20261213231402 -0300" stop="20261214020801 -0300" channel="sportv-3">
+  <programme start="20261213233740 -0300" stop="20261214023054 -0300" channel="sportv-3">
     <title lang="pt">VT - One Fight Night: 46</title>
     <desc lang="pt">O One Fight Night traz grandes combates e alguns dos principais nomes do MMA mundial em mais uma noite eletrizante de lutas .</desc>
     <length units="minutes">173</length>
     <category lang="en">sports (general)</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214020805 -0300" stop="20261214050057 -0300" channel="sportv-3">
+  <programme start="20261214023057 -0300" stop="20261214052548 -0300" channel="sportv-3">
     <title lang="pt">VT - Jungle Fight: 158 - MMA World League</title>
     <sub-title lang="pt">Rio De Janeiro, RJ</sub-title>
     <desc lang="pt">Fique por dentro do melhor do MMA da América Latina no Jungle Fight.
 </desc>
-    <length units="minutes">172</length>
+    <length units="minutes">174</length>
     <category lang="en">sports (general)</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214073000 -0300" stop="20261214085959 -0300" channel="sportv-3">
+  <programme start="20261214052554 -0300" stop="20261214065035 -0300" channel="sportv-3">
     <title lang="pt">VT - Grand Slam de Judô: Tóqio, Japão</title>
     <sub-title lang="pt">Finais</sub-title>
     <desc lang="pt">Veja as grandes estrelas internacionais do Judô aqui no sportv!</desc>
-    <length units="minutes">89</length>
+    <length units="minutes">84</length>
     <category lang="en">sports (general)</category>
     <previously-shown/>
   </programme>
-  <programme start="20261214090000 -0300" stop="20261214092959 -0300" channel="sportv-3">
+  <programme start="20261214065036 -0300" stop="20261214090258 -0300" channel="sportv-3">
+    <title lang="pt">1/1 Official Film Barcelona: Episódio Único</title>
+    <sub-title lang="pt">realizado em 23/09/2022</sub-title>
+    <length units="minutes">132</length>
+    <category lang="en">sports (general)</category>
+    <date>20220923</date>
+  </programme>
+  <programme start="20261214090300 -0300" stop="20261214092959 -0300" channel="sportv-3">
     <title lang="pt">Faixa Olímpica: Land Of Legends - Supremacia no Esporte #2 - Judô no Japão</title>
     <desc lang="pt">Descubra por que alguns países são tão hegemônicos em determinados esportes. Neste episódio, os segredos do domínio do Japão no judô.</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">26</length>
     <category lang="en">sports (general)</category>
   </programme>
   <programme start="20261214093000 -0300" stop="20261214095959 -0300" channel="sportv-3">
@@ -87791,7 +87884,7 @@ Mais do que um filme sobre futebol, o resultado dessa aventura é um intercâmbi
       <value>[14]</value>
     </rating>
   </programme>
-  <programme start="20261213234534 -0300" stop="20261214014959 -0300" channel="telecine-action">
+  <programme start="20261213234534 -0300" stop="20261214015024 -0300" channel="telecine-action">
     <title lang="pt">Assalto ao Banco da Espanha</title>
     <desc lang="pt">O engenheiro Thom aceita participar de um assalto ao Banco da Espanha. O roubo se torna uma incessante luta contra o tempo para se darem bem em meio à Copa do Mundo.</desc>
     <length units="minutes">124</length>
@@ -87807,15 +87900,15 @@ Mais do que um filme sobre futebol, o resultado dessa aventura é um intercâmbi
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214015031 -0300" stop="20261214033959 -0300" channel="telecine-action">
+  <programme start="20261214015030 -0300" stop="20261214034040 -0300" channel="telecine-action">
     <title lang="pt">Noites Brutais</title>
     <desc lang="pt">Tess aluga uma casa para se hospedar e descobre que já havia alguém instalado nela. Ela aceita dividir a casa para passar a noite, mas logo percebe que o lugar reserva ainda mais terríveis surpresas.</desc>
-    <length units="minutes">109</length>
+    <length units="minutes">110</length>
     <rating system="Brazil">
       <value>[18]</value>
     </rating>
   </programme>
-  <programme start="20261214034000 -0300" stop="20261214055959 -0300" channel="telecine-action">
+  <programme start="20261214034048 -0300" stop="20261214055959 -0300" channel="telecine-action">
     <title lang="pt">Anjos Da Noite - Underworld</title>
     <desc lang="pt">Serena é uma habilidosa vampira. Ela percebe que seus inimigos lobisomens estão interessados em um homem e decide salvá-lo. Mais tarde, ela descobre um segredo que trará consequências para os clãs.</desc>
     <length units="minutes">139</length>
@@ -88368,7 +88461,7 @@ vê uma 24ª e perigosa identidade prestes a assumir o controle.</desc>
       <value>[18]</value>
     </rating>
   </programme>
-  <programme start="20261214014029 -0300" stop="20261214031959 -0300" channel="telecine-cult">
+  <programme start="20261214014029 -0300" stop="20261214032026 -0300" channel="telecine-cult">
     <title lang="pt">Avenida Beira-Mar</title>
     <desc lang="pt">Após a separação dos pais, Rebeca se muda com sua mãe para o bairro de Piratininga, em Niterói, e acaba conhecendo Mika, uma menina trans. Essa amizade traz um novo olhar sobre a vida para as duas.
 </desc>
@@ -88377,7 +88470,7 @@ vê uma 24ª e perigosa identidade prestes a assumir o controle.</desc>
       <value>[14]</value>
     </rating>
   </programme>
-  <programme start="20261214032000 -0300" stop="20261214050459 -0300" channel="telecine-cult">
+  <programme start="20261214032032 -0300" stop="20261214050512 -0300" channel="telecine-cult">
     <title lang="pt">Sangue Em Sonora</title>
     <desc lang="pt">Matt tenta recuperar um cavalo que lhe foi roubado por um bandido mexicano.</desc>
     <length units="minutes">104</length>
@@ -88385,7 +88478,7 @@ vê uma 24ª e perigosa identidade prestes a assumir o controle.</desc>
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214050500 -0300" stop="20261214075459 -0300" channel="telecine-cult">
+  <programme start="20261214050517 -0300" stop="20261214075459 -0300" channel="telecine-cult">
     <title lang="pt">Ran</title>
     <desc lang="pt">Hidetora, chefe do clã Ichimonjis, se aposenta e anuncia que pretende dividir seu reino entre os três filhos. Isso lança o clã em uma disputa sangrenta pelo poder.</desc>
     <length units="minutes">169</length>
@@ -88927,7 +89020,7 @@ vê uma 24ª e perigosa identidade prestes a assumir o controle.</desc>
       <value>[14]</value>
     </rating>
   </programme>
-  <programme start="20261213201037 -0300" stop="20261213220029 -0300" channel="telecine-fun">
+  <programme start="20261213201037 -0300" stop="20261213220028 -0300" channel="telecine-fun">
     <title lang="pt">Um Time Show De Bola</title>
     <desc lang="pt">Para impedir que um antigo rival transforme sua cidade em parque temático, Amadeo enfrenta-o em uma partida épica de totó, com jogadores que ganham vida para ajudá-lo.</desc>
     <length units="minutes">109</length>
@@ -88943,7 +89036,7 @@ vê uma 24ª e perigosa identidade prestes a assumir o controle.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261213234036 -0300" stop="20261214012532 -0300" channel="telecine-fun">
+  <programme start="20261213234035 -0300" stop="20261214012531 -0300" channel="telecine-fun">
     <title lang="pt">Vovó...Zona</title>
     <desc lang="pt">Malcolm, um agente do FBI, planeja uma armadilha para capturar um assaltante foragido. Quando a missão sai do controle, Malcolm precisa se disfarçar de avó para seguir com o plano.</desc>
     <length units="minutes">104</length>
@@ -88951,7 +89044,7 @@ vê uma 24ª e perigosa identidade prestes a assumir o controle.</desc>
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261213234036 -0300" stop="20261214012532 -0300" channel="telecine-fun">
+  <programme start="20261213234035 -0300" stop="20261214012531 -0300" channel="telecine-fun">
     <title lang="pt">Vovó...Zona</title>
     <desc lang="pt">Malcolm, um agente do FBI, planeja uma armadilha para capturar um assaltante foragido. Quando a missão sai do controle, Malcolm precisa se disfarçar de avó para seguir com o plano.</desc>
     <length units="minutes">104</length>
@@ -88959,7 +89052,7 @@ vê uma 24ª e perigosa identidade prestes a assumir o controle.</desc>
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214012538 -0300" stop="20261214025459 -0300" channel="telecine-fun">
+  <programme start="20261214012538 -0300" stop="20261214025532 -0300" channel="telecine-fun">
     <title lang="pt">Missão Antena - Uma Aventura Intergaláctica</title>
     <desc lang="pt">Allan é um jovem que encontra a ET Luna, que caiu na Terra acidentalmente. Quando sua nave é levada, eles pedem a ajuda de Walter, um idoso obcecado por aliens, para tentar levá-la de volta para casa.</desc>
     <length units="minutes">89</length>
@@ -88967,7 +89060,7 @@ vê uma 24ª e perigosa identidade prestes a assumir o controle.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214025500 -0300" stop="20261214043459 -0300" channel="telecine-fun">
+  <programme start="20261214025539 -0300" stop="20261214043529 -0300" channel="telecine-fun">
     <title lang="pt">Um Maluco No Golfe</title>
     <desc lang="pt">Happy sonha em jogar hóquei, mas não sabe patinar. Um dia, descobre talento no golfe e começa a chamar atenção com suas jogadas atrapalhadas e inusitadas.</desc>
     <length units="minutes">99</length>
@@ -88975,7 +89068,7 @@ vê uma 24ª e perigosa identidade prestes a assumir o controle.</desc>
       <value>[14]</value>
     </rating>
   </programme>
-  <programme start="20261214043500 -0300" stop="20261214061959 -0300" channel="telecine-fun">
+  <programme start="20261214043534 -0300" stop="20261214061959 -0300" channel="telecine-fun">
     <title lang="pt">Tô De Graça - O Filme</title>
     <desc lang="pt">Graça leva sua família toda para passar um fim de semana em Búzios após ganhar uma indenização. Porém as coisas não saem como planejadas e, para variar, eles acabam se metendo em confusões hilárias.
 </desc>
@@ -89586,15 +89679,15 @@ vê uma 24ª e perigosa identidade prestes a assumir o controle.</desc>
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261214011113 -0300" stop="20261214025959 -0300" channel="telecine-pipoca">
+  <programme start="20261214011113 -0300" stop="20261214030056 -0300" channel="telecine-pipoca">
     <title lang="pt">A Longa Marcha - Caminhe ou Morra</title>
     <desc lang="pt">Em um futuro distópico, um grupo de jovens participa da Longa Caminhada, na qual apenas um pode chegar ao final e manter o ritmo é questão de sobrevivência.</desc>
-    <length units="minutes">108</length>
+    <length units="minutes">109</length>
     <rating system="Brazil">
       <value>[18]</value>
     </rating>
   </programme>
-  <programme start="20261214030000 -0300" stop="20261214043459 -0300" channel="telecine-pipoca">
+  <programme start="20261214030103 -0300" stop="20261214043556 -0300" channel="telecine-pipoca">
     <title lang="pt">Cada Um Na Sua Casa</title>
     <desc lang="pt">Alienígenas chamados Boov invadem a Terra e convivem pacificamente com os humanos. Quando a jovem Tip encontra o alien trapalhão Oh, os dois se juntam numa aventura.</desc>
     <length units="minutes">94</length>
@@ -89602,10 +89695,10 @@ vê uma 24ª e perigosa identidade prestes a assumir o controle.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214043500 -0300" stop="20261214072959 -0300" channel="telecine-pipoca">
+  <programme start="20261214043601 -0300" stop="20261214072959 -0300" channel="telecine-pipoca">
     <title lang="pt">Fogo Contra Fogo</title>
     <desc lang="pt">Um grupo de ladrões de banco profissionais começa a sentir a pressão da polícia quando, sem saber, deixa uma pista do último assalto.</desc>
-    <length units="minutes">174</length>
+    <length units="minutes">173</length>
     <rating system="Brazil">
       <value>[16]</value>
     </rating>
@@ -90132,7 +90225,7 @@ para protegê-la de uma falsa acusação que ameaça sua família.</desc>
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261213233558 -0300" stop="20261214022459 -0300" channel="telecine-premium">
+  <programme start="20261213233558 -0300" stop="20261214022532 -0300" channel="telecine-premium">
     <title lang="pt">John Wick 4: Baba Yaga</title>
     <desc lang="pt">John Wick descobre uma maneira de derrotar a Alta Cúpula, mas, para conquistar sua liberdade, precisará enfrentar um novo inimigo muito poderoso. Por sorte, encontrará velhos aliados que o ajudarão.</desc>
     <length units="minutes">169</length>
@@ -90140,7 +90233,7 @@ para protegê-la de uma falsa acusação que ameaça sua família.</desc>
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261213233558 -0300" stop="20261214022459 -0300" channel="telecine-premium">
+  <programme start="20261213233558 -0300" stop="20261214022532 -0300" channel="telecine-premium">
     <title lang="pt">John Wick 4: Baba Yaga</title>
     <desc lang="pt">John Wick descobre uma maneira de derrotar a Alta Cúpula, mas, para conquistar sua liberdade, precisará enfrentar um novo inimigo muito poderoso. Por sorte, encontrará velhos aliados que o ajudarão.</desc>
     <length units="minutes">169</length>
@@ -90148,7 +90241,7 @@ para protegê-la de uma falsa acusação que ameaça sua família.</desc>
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261214022500 -0300" stop="20261214042959 -0300" channel="telecine-premium">
+  <programme start="20261214022539 -0300" stop="20261214043030 -0300" channel="telecine-premium">
     <title lang="pt">Eduardo E Mônica</title>
     <desc lang="pt">Eduardo e Mônica se conhecem numa festa. Eles se apaixonam e começam uma linda história de amor, mas suas diferenças logo serão obstáculos para essa relação.</desc>
     <length units="minutes">124</length>
@@ -90156,7 +90249,7 @@ para protegê-la de uma falsa acusação que ameaça sua família.</desc>
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261214043000 -0300" stop="20261214060959 -0300" channel="telecine-premium">
+  <programme start="20261214043034 -0300" stop="20261214060959 -0300" channel="telecine-premium">
     <title lang="pt">O Melhor Amigo</title>
     <desc lang="pt">Lucas está passando por uma crise em seu relacionamento e, por isso, viaja sozinho para o litoral. Lá, ele reencontra Felipe, um antigo amor, e se vê mergulhando nos sentimentos do passado.</desc>
     <length units="minutes">99</length>
@@ -90692,15 +90785,15 @@ para protegê-la de uma falsa acusação que ameaça sua família.</desc>
       <value>[14]</value>
     </rating>
   </programme>
-  <programme start="20261214014942 -0300" stop="20261214021853 -0300" channel="telecine-touch">
+  <programme start="20261214014942 -0300" stop="20261214033510 -0300" channel="telecine-touch">
     <title lang="pt">Tatame</title>
     <desc lang="pt">A judoca iraniana Leila está no Campeonato Mundial de Judô com a intenção de levar para casa a primeira medalha de ouro do Irã.</desc>
-    <length units="minutes">29</length>
+    <length units="minutes">105</length>
     <rating system="Brazil">
       <value>[14]</value>
     </rating>
   </programme>
-  <programme start="20261214033500 -0300" stop="20261214051459 -0300" channel="telecine-touch">
+  <programme start="20261214033516 -0300" stop="20261214051427 -0300" channel="telecine-touch">
     <title lang="pt">Sempre Ao Seu Lado</title>
     <desc lang="pt">O professor Wilson acolhe um filhote de Akita perdido e, ao longo dos anos, desenvolve com ele uma relação marcada por lealdade, devoção e amor eterno.</desc>
     <length units="minutes">99</length>
@@ -90708,10 +90801,10 @@ para protegê-la de uma falsa acusação que ameaça sua família.</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261214051500 -0300" stop="20261214063959 -0300" channel="telecine-touch">
+  <programme start="20261214051433 -0300" stop="20261214052359 -0300" channel="telecine-touch">
     <title lang="pt">Fala Sério, Mãe!</title>
     <desc lang="pt">Ângela é mãe da adolescente Malu. Enquanto tenta guiar a filha durante uma das fases mais difíceis da vida, acaba fazendo Malu sofrer com os cuidados excessivos e seu jeito conservador.</desc>
-    <length units="minutes">84</length>
+    <length units="minutes">9</length>
     <rating system="Brazil">
       <value>[10]</value>
     </rating>
